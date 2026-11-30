@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-27T12:08:15Z",
+  "generatedAt": "2026-11-30T12:08:54Z",
   "daily": {
-    "date": "2026-11-27",
-    "topThemeKey": "standards",
-    "topThemeTitle": "Interoperability & Standards",
-    "topThemeBody": "The QTI survey (Nov. 30), the CLR 2.0 showcase (Dec. 3), the LTI 1.3 cutover (Dec. 31) and Ed-Fi API v8.1 set the year-end agenda.",
+    "date": "2026-11-30",
+    "topThemeKey": "aiclass",
+    "topThemeTitle": "AI in Classrooms & Childhood",
+    "topThemeBody": "Advice now favors staff-first AI rollouts and assignments that make students think. Brookings advises against AI toys for young children.",
     "themes": [
+      {
+        "k": "aiclass",
+        "title": "AI in Classrooms & Childhood",
+        "weight": 12
+      },
       {
         "k": "standards",
         "title": "Interoperability & Standards",
-        "weight": 10
-      },
-      {
-        "k": "aiclass",
-        "title": "AI in Classrooms & Academic Trust",
         "weight": 9
       },
       {
         "k": "aigov",
         "title": "Governing AI Inside School Tools",
-        "weight": 7
+        "weight": 6
       },
       {
         "k": "higher",
-        "title": "Higher Ed Enrollment & Governance",
-        "weight": 7
+        "title": "Higher Ed Programs & Enrollment",
+        "weight": 5
+      },
+      {
+        "k": "security",
+        "title": "Cybersecurity & Data Breaches",
+        "weight": 4
       },
       {
         "k": "buying",
         "title": "Trust, Evidence & EdTech Buying",
-        "weight": 6
-      },
-      {
-        "k": "security",
-        "title": "Cybersecurity Operations",
-        "weight": 5
+        "weight": 3
       }
     ]
   },
   "heroWeek": {
-    "weekKey": "2026-11-23",
-    "weekRange": "11/23-11/29",
-    "status": "approved",
+    "weekKey": "2026-11-30",
+    "weekRange": "11/30-12/6",
+    "status": "pending",
     "displayedWeek": "2026-11-23",
     "currentImage": "assets/illustrations/hero-2026-11-23.webp",
     "styleGuideUrl": "https://supertoki.github.io/edtech-daily-digest/api/hero-style.json",
-    "themeKey": "governance",
-    "themeTitle": "AI Governance & Vendor Accountability",
-    "themeBody": "Districts are building AI tool inventories and risk tiers, and want vendors to give notice before adding AI to approved products.",
+    "themeKey": "standards",
+    "themeTitle": "Interoperability & Standards",
+    "themeBody": "The QTI survey closes today. Next come LTI Community Day (Dec. 1), the CLR 2.0 showcase (Dec. 3) and the Dec. 31 LTI 1.3 cutover.",
     "themeProp": "the graduated-AI network mascot with no extra prop",
-    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: AI Governance & Vendor Accountability - Districts are building AI tool inventories and risk tiers, and want vendors to give notice before adding AI to approved products.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
+    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: Interoperability & Standards - The QTI survey closes today. Next come LTI Community Day (Dec. 1), the CLR 2.0 showcase (Dec. 3) and the Dec. 31 LTI 1.3 cutover.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
   }
 }
