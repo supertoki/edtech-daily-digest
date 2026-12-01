@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-30T12:08:54Z",
+  "generatedAt": "2026-12-01T12:08:25Z",
   "daily": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "topThemeKey": "aiclass",
     "topThemeTitle": "AI in Classrooms & Childhood",
-    "topThemeBody": "Advice now favors staff-first AI rollouts and assignments that make students think. Brookings advises against AI toys for young children.",
+    "topThemeBody": "Guidance favors staff-first AI rollouts and grade-band expectations. Brookings still advises families against AI toys this holiday season.",
     "themes": [
       {
         "k": "aiclass",
         "title": "AI in Classrooms & Childhood",
-        "weight": 12
+        "weight": 9
       },
       {
         "k": "standards",
@@ -19,21 +19,21 @@
       {
         "k": "aigov",
         "title": "Governing AI Inside School Tools",
-        "weight": 6
-      },
-      {
-        "k": "higher",
-        "title": "Higher Ed Programs & Enrollment",
         "weight": 5
       },
       {
         "k": "security",
         "title": "Cybersecurity & Data Breaches",
-        "weight": 4
+        "weight": 5
       },
       {
         "k": "buying",
         "title": "Trust, Evidence & EdTech Buying",
+        "weight": 5
+      },
+      {
+        "k": "policy",
+        "title": "Higher Ed Law & Policy",
         "weight": 3
       }
     ]
