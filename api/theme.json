@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-01T12:08:25Z",
+  "generatedAt": "2026-12-02T12:08:50Z",
   "daily": {
-    "date": "2026-12-01",
-    "topThemeKey": "aiclass",
-    "topThemeTitle": "AI in Classrooms & Childhood",
-    "topThemeBody": "Guidance favors staff-first AI rollouts and grade-band expectations. Brookings still advises families against AI toys this holiday season.",
+    "date": "2026-12-02",
+    "topThemeKey": "aigov",
+    "topThemeTitle": "Governing AI in School Tools",
+    "topThemeBody": "A federal task force is discussing AI vendor incident reporting, while Google's Search-without-AI deadline has passed with no public reply.",
     "themes": [
       {
-        "k": "aiclass",
-        "title": "AI in Classrooms & Childhood",
-        "weight": 9
+        "k": "aigov",
+        "title": "Governing AI in School Tools",
+        "weight": 14
       },
       {
         "k": "standards",
         "title": "Interoperability & Standards",
-        "weight": 9
-      },
-      {
-        "k": "aigov",
-        "title": "Governing AI Inside School Tools",
-        "weight": 5
+        "weight": 7
       },
       {
         "k": "security",
         "title": "Cybersecurity & Data Breaches",
-        "weight": 5
+        "weight": 6
       },
       {
-        "k": "buying",
-        "title": "Trust, Evidence & EdTech Buying",
+        "k": "evidence",
+        "title": "Evidence & Research Capacity",
         "weight": 5
       },
       {
         "k": "policy",
-        "title": "Higher Ed Law & Policy",
+        "title": "Higher Ed Policy & Labor",
+        "weight": 5
+      },
+      {
+        "k": "aiwork",
+        "title": "AI, Careers & College Search",
         "weight": 3
       }
     ]
