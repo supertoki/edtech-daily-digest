@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-02T12:08:50Z",
+  "generatedAt": "2026-12-03T12:08:32Z",
   "daily": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "topThemeKey": "aigov",
-    "topThemeTitle": "Governing AI in School Tools",
-    "topThemeBody": "A federal task force is discussing AI vendor incident reporting, while Google's Search-without-AI deadline has passed with no public reply.",
+    "topThemeTitle": "AI Guardrails & Vendor Pledges",
+    "topThemeBody": "Microsoft's 10-point school AI pledge bans training on student data, and a federal task force is discussing AI incident reporting. Critics want more than privacy promises.",
     "themes": [
       {
         "k": "aigov",
-        "title": "Governing AI in School Tools",
-        "weight": 14
+        "title": "AI Guardrails & Vendor Pledges",
+        "weight": 10
       },
       {
-        "k": "standards",
-        "title": "Interoperability & Standards",
-        "weight": 7
+        "k": "infra",
+        "title": "Standards & Infrastructure",
+        "weight": 9
       },
       {
-        "k": "security",
-        "title": "Cybersecurity & Data Breaches",
+        "k": "educators",
+        "title": "Educators, Workload & AI",
         "weight": 6
       },
       {
-        "k": "evidence",
-        "title": "Evidence & Research Capacity",
-        "weight": 5
+        "k": "readiness",
+        "title": "AI Readiness & Authentic Work",
+        "weight": 4
+      },
+      {
+        "k": "finance",
+        "title": "A Shrinking, Strained Sector",
+        "weight": 3
       },
       {
         "k": "policy",
-        "title": "Higher Ed Policy & Labor",
-        "weight": 5
-      },
-      {
-        "k": "aiwork",
-        "title": "AI, Careers & College Search",
-        "weight": 3
+        "title": "Transparency & Accountability",
+        "weight": 2
       }
     ]
   },
