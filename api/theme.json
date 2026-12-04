@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-03T12:08:32Z",
+  "generatedAt": "2026-12-04T12:08:16Z",
   "daily": {
-    "date": "2026-12-03",
-    "topThemeKey": "aigov",
-    "topThemeTitle": "AI Guardrails & Vendor Pledges",
-    "topThemeBody": "Microsoft's 10-point school AI pledge bans training on student data, and a federal task force is discussing AI incident reporting. Critics want more than privacy promises.",
+    "date": "2026-12-04",
+    "topThemeKey": "sector",
+    "topThemeTitle": "Sector Strain & Standards Work",
+    "topThemeBody": "Cuts and buyouts continue across higher ed. 1EdTech's LTI, CASE and Edu-API groups meet next week, and Ed-Fi ships Admin API 2.4.",
     "themes": [
       {
+        "k": "sector",
+        "title": "Sector Strain & Standards Work",
+        "weight": 8
+      },
+      {
         "k": "aigov",
-        "title": "AI Guardrails & Vendor Pledges",
-        "weight": 10
-      },
-      {
-        "k": "infra",
-        "title": "Standards & Infrastructure",
-        "weight": 9
-      },
-      {
-        "k": "educators",
-        "title": "Educators, Workload & AI",
+        "title": "AI Governance Gaps",
         "weight": 6
       },
       {
-        "k": "readiness",
-        "title": "AI Readiness & Authentic Work",
+        "k": "literacy",
+        "title": "AI Literacy & Classroom Practice",
+        "weight": 6
+      },
+      {
+        "k": "evidence",
+        "title": "Evidence & Vendor Accountability",
         "weight": 4
       },
       {
-        "k": "finance",
-        "title": "A Shrinking, Strained Sector",
-        "weight": 3
+        "k": "workforce",
+        "title": "Career & Workforce Readiness",
+        "weight": 4
       },
       {
-        "k": "policy",
-        "title": "Transparency & Accountability",
-        "weight": 2
+        "k": "security",
+        "title": "Security & Networks",
+        "weight": 4
       }
     ]
   },

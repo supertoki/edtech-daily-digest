@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-04",
+ "dateLabel": "DECEMBER 4, 2026",
+ "headline": "Governance Before Scale",
+ "thesis": "Survey data shows <b>only a quarter of colleges have a formal AI policy</b>, and school leaders are asking edtech vendors to <b>prove their tools work and protect student data</b>.",
+ "summary": "EdTech Digest reports a Jenzabar survey in which <b>only 25% of respondents said their institution has a formal, institution-wide AI policy</b>, and it argues that the next phase of campus AI adoption has to start with governance. That matters this month because <b>SUNY's 64 campuses must have AI guidelines in place by Dec. 31</b>. In K-12, EdSurge looks back on a federal edtech forum where leaders told companies to <b>show their tools work and protect student and teacher data</b>, and a separate essay makes the case for <b>AI literacy starting in elementary school</b>. Brookings proposes <b>student AI councils</b> in every school. On workforce, EdTech Digest highlights <b>industry-sponsored capstones</b> and <b>Align</b>, a free career-simulation platform. Ed-Fi's <b>Texas CCMR</b> impact story links real-time data to gains in college and career readiness. On security, the <b>College Board is investigating an AI-assisted hack</b>, and EdTech Magazine says schools moving bells and paging to IP need <b>reliable networks</b> first. Inside Higher Ed's student survey adds that <b>25% of students change how they write to avoid false AI-detector flags</b>.",
+ "footnote": "Compiled from 11 curated edtech sources · DECEMBER 4, 2026 · Direct page fetches were blocked in this run, so research used web search and dates come from search listings and URLs. No source had an item dated Dec. 4 in search results. EdSurge and EdTech Digest had items dated Dec. 3, and EdTech Magazine had a Dec. 2 item. The other sources show recent, upcoming or evergreen items.",
+ "themes": [
+  {"k": "aigov", "icon": "ti-shield-check", "title": "AI Governance Gaps", "body": "Only <b>25% of institutions</b> report a formal AI policy, and <b>SUNY's Dec. 31 deadline</b> is close. Brookings wants <b>student AI councils</b> in every school."},
+  {"k": "literacy", "icon": "ti-bulb", "title": "AI Literacy & Classroom Practice", "body": "One essay calls for <b>AI literacy from elementary school onward</b>. Teachers are turning passive apps into <b>creative projects</b>, and students are adjusting how they write to <b>avoid false detector flags</b>."},
+  {"k": "evidence", "icon": "ti-clipboard-check", "title": "Evidence & Vendor Accountability", "body": "Leaders are asking edtech partners to <b>prove impact and protect data</b>. One commentary argues that <b>states are responsible for what happens after testing</b>."},
+  {"k": "workforce", "icon": "ti-briefcase", "title": "Career & Workforce Readiness", "body": "Industry-sponsored <b>capstones</b>, the <b>Align</b> career simulator and Texas <b>CCMR</b> data alerts all tie learning to what students do after graduation."},
+  {"k": "security", "icon": "ti-lock", "title": "Security & Networks", "body": "The <b>College Board is investigating an AI-assisted hack</b>, CISA has flagged exploited vulnerabilities, and IP-based school communications depend on <b>reliable networks</b>."},
+  {"k": "sector", "icon": "ti-chart-arrows", "title": "Sector Strain & Standards Work", "body": "<b>Cuts and buyouts</b> continue across higher ed. 1EdTech's <b>LTI, CASE and Edu-API</b> groups meet next week, and Ed-Fi ships <b>Admin API 2.4</b>."}
+ ],
+ "sources": [
+  {"name": "Education Technology Insights", "dom": "educationtechnologyinsights.com", "icon": "ti-news",
+   "note": "No items newer than Nov. 10 could be confirmed; recent features and 2026 vendor lists are shown.",
+   "arts": [
+    {"t": "Top Personalized Learning Solutions 2026", "u": "https://www.educationtechnologyinsights.com/a/personalized-learning-solutions", "s": "ETI's 2026 recognition list of personalized learning vendors, which names PowerSchool for its assessment tools and AI features."},
+    {"t": "Top K-12 Solution Providers 2026", "u": "https://www.educationtechnologyinsights.com/a/k-12-solution-providers", "s": "ETI's annual list of K-12 solution providers."},
+    {"t": "Enhancing Educational Outcomes with Learning Management System", "u": "https://www.educationtechnologyinsights.com/news/enhancing-educational-outcomes-with-learning-management-system-nid-4029.html", "s": "A feature on how learning management systems support teaching and learning outcomes.", "d": "NOV 10"}
+   ]},
+  {"name": "1EdTech Events", "dom": "1edtech.org", "icon": "ti-calendar-event",
+   "note": "Nothing is scheduled for Dec. 4; next week's meetings are shown.",
+   "arts": [
+    {"t": "LTI Project Group", "u": "https://www.1edtech.org/events/lti-project-group", "s": "The LTI working group meets Tuesdays from 12 to 1 PM ET, starting Dec. 8, the same day as the Student Safety Task Force.", "d": "DEC 8", "th": ["sector"]},
+    {"t": "LTI Product Steering Committee", "u": "https://www.1edtech.org/events/lti-product-steering-committee", "s": "Steering committee for providers with a fully certified LTI product; the CLR Task Force and Edu-API also meet Dec. 9.", "d": "DEC 9", "th": ["sector"]},
+    {"t": "CASE Best Practices for Global HED and Workforce Project Group", "u": "https://www.1edtech.org/events/case-best-practices-for-global-hed-and-workforce-project-group-meeting", "s": "Project group on using the CASE competency standard in higher ed and workforce settings; another session is set for Dec. 23.", "d": "DEC 9", "th": ["sector", "workforce"]},
+    {"t": "Edu-API Project Group", "u": "https://www.1edtech.org/about/groups/edu-api-project-group/meeting", "s": "Working session on the Edu-API standard for student information system data exchange in higher ed.", "d": "DEC 14", "th": ["sector"]},
+    {"t": "LTI Member Community Day", "u": "https://www.1edtech.org/events/lti-member-community-day", "s": "Members-wide LTI community session held earlier this week.", "d": "DEC 1", "tag": "old"},
+    {"t": "Events and Meetings calendar", "u": "https://www.1edtech.org/events", "s": "The full calendar of 1EdTech meetings, including Learning Impact 2027 in San Antonio, Feb. 8–10."}
+   ]},
+  {"name": "EdTech Week", "dom": "edtechweek.com", "icon": "ti-calendar-star",
+   "note": "EDTECH WEEK 2026 took place in October; the site now promotes the October 2027 festival.",
+   "arts": [
+    {"t": "EDTECH WEEK — 2027 festival", "u": "https://www.edtechweek.com/", "s": "The October 2027 festival in New York will be centered at Teachers College, Columbia; exact dates have not been announced."},
+    {"t": "GHP Emerging Awards", "u": "https://www.edtechweek.com/ghp-emerging", "s": "Applications for the 2027 emerging-company awards are due Aug. 1, 2027, and finalists will be notified by Sept. 30."},
+    {"t": "StartEd CEO Summit", "u": "https://www.edtechweek.com/started-ceo-summit", "s": "An invitation-only summit for leaders of edtech companies with more than $10M in annual revenue."}
+   ]},
+  {"name": "Ed-Fi Impact Stories", "dom": "ed-fi.org", "icon": "ti-database",
+   "note": "No new posts since Nov. 7; recent releases and impact stories are shown.",
+   "arts": [
+    {"t": "Real-Time Data, Real College and Career Results", "u": "https://www.ed-fi.org/resources/impact-stories/real-time-data-real-college-and-career-results/", "s": "Texas CCMR Insights alerts built on Ed-Fi data helped districts such as Lake Worth ISD raise accountability ratings by up to 46% in one year.", "th": ["workforce", "evidence"]},
+    {"t": "Ed-Fi API v8.1: Now Available", "u": "https://docs.ed-fi.org/blog/2026/11/07/", "s": "Releases API v8.1 and MetaEd v4.9, and tells v8.0 deployments to upgrade and re-provision.", "d": "NOV 7", "th": ["sector"]},
+    {"t": "Ed-Fi Admin App 4.1 and Admin API 2.4 Released", "u": "https://docs.ed-fi.org/blog/2026/11/06/admin-app-and-admin-api-release/", "s": "Admin API 2.4 adds a v3 mode aligned with the API v8 Management API specification.", "d": "NOV 6", "th": ["sector"]},
+    {"t": "Ed-Fi Technology Roadmap Update: Fall 2026", "u": "https://docs.ed-fi.org/blog/2026/11/05/", "s": "Data Standard 6.2 is targeted for 2027-Q1, and a breaking 7.0 release for 2027-Q2.", "d": "NOV 5"}
+   ]},
+  {"name": "EdSurge", "dom": "edsurge.com", "icon": "ti-bolt",
+   "arts": [
+    {"t": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It", "u": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it", "s": "An educator's essay argues that K-12 schools should teach AI literacy explicitly, starting in elementary grades.", "d": "DEC 3", "tag": "new", "th": ["literacy"]},
+    {"t": "Beyond Adoption: What Schools and Edtech Partners Owe Students and Parents", "u": "https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents", "s": "A look back at a U.S. Department of Education edtech forum where leaders asked companies to show their tools work and to protect student and teacher data.", "d": "DEC 2", "tag": "new", "th": ["evidence", "aigov"]},
+    {"t": "Beyond the Game: How Two Early Childhood Teachers Made Classroom Tech Creative", "u": "https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative", "s": "From an ISTE innovation cohort series, a profile of two early childhood teachers who replaced passive apps with active, creative projects.", "d": "DEC 2", "tag": "new", "th": ["literacy"]},
+    {"t": "Microsoft Pledges to Bake Safety Into AI for Schools. Some Observers Want More.", "u": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-ai-for-schools-some-observers-want-more", "s": "Microsoft's 10-principle pledge bans training AI on student data and requires breach notice within 72 hours, but critics want more.", "d": "DEC 2", "th": ["aigov"]}
+   ]},
+  {"name": "THE Journal", "dom": "thejournal.com", "icon": "ti-device-laptop",
+   "note": "No items dated Dec. 2–4 were found; the newest coverage is shown.",
+   "arts": [
+    {"t": "States Must Be Accountable for What Happens After Testing", "u": "https://thejournal.com/articles/2026/12/01/states-must-be-accountable-for-what-happens-after-testing.aspx", "s": "An op-ed argues that a state shouldn't call its testing system a success while students flagged as struggling still get no support.", "d": "DEC 1", "th": ["evidence"]},
+    {"t": "Call for Opinions: 2027 Predictions for Education IT", "u": "https://thejournal.com/articles/2026/12/01/call-for-opinions-2027-predictions-for-education-it.aspx", "s": "THE Journal is collecting 2027 education IT predictions, with submissions due Dec. 21.", "d": "DEC 1"},
+    {"t": "Broadcom and CISA Flag Critical Cybersecurity Flaws", "u": "https://thejournal.com/articles/2026/11/30/broadcom-and-cisa-flag-critical-cybersecurity-flaws.aspx", "s": "CISA added four exploited vulnerabilities to its catalog, and Broadcom flagged critical flaws for IT teams to patch.", "d": "NOV 30", "th": ["security"]},
+    {"t": "U.S. AI Task Force Tackles Vendor Incident Reporting", "u": "https://thejournal.com/articles/2026/11/30/us-ai-task-force-tackles-vendor-incident-reporting.aspx", "s": "A federal task force is discussing how AI developers and critical-infrastructure providers should share safety incident information.", "d": "NOV 30", "th": ["aigov"]}
+   ]},
+  {"name": "EdTech Magazine", "dom": "edtechmagazine.com", "icon": "ti-school",
+   "arts": [
+    {"t": "Modernized School Communications Systems Require a Reliable Network", "u": "https://edtechmagazine.com/k12/article/2026/12/modernized-school-communications-systems-require-reliable-network", "s": "Before moving bells and paging to IP-based systems, schools should prepare their networks with good cabling, segmentation and backup plans for outages.", "d": "DEC 2", "tag": "new", "lvl": "K-12", "th": ["security"]},
+    {"t": "The College AI Problem Starts in High School", "u": "https://edtechmagazine.com/k12/article/2026/12/college-ai-problem-starts-high-school", "s": "A high school senior writes about AI readiness and cites a study in which students who used unrestricted GPT-4 for math practice scored lower on exams without AI.", "d": "DEC 1", "lvl": "K-12", "th": ["literacy"]},
+    {"t": "Why Quantum Computing Belongs on Every Campus's Radar", "u": "https://edtechmagazine.com/higher/article/2026/12/why-quantum-computing-belongs-every-campuss-radar", "s": "Recommends partnerships, shared or cloud access to quantum systems, and early post-quantum cryptography planning.", "d": "DEC 1", "lvl": "Higher Ed", "th": ["security"]},
+    {"t": "What SUNY's AI Policy Means for Higher Ed IT Leaders", "u": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon", "s": "SUNY's 64 campuses must have AI guidelines covering roles, training and procurement safeguards in place by Dec. 31, 2026.", "d": "JUN", "lvl": "Higher Ed", "th": ["aigov"]}
+   ]},
+  {"name": "Inside Higher Ed", "dom": "insidehighered.com", "icon": "ti-building-bank",
+   "note": "No items dated Dec. 4 were found; the newest coverage is shown.",
+   "arts": [
+    {"t": "The State of the College Student Experience", "u": "https://www.insidehighered.com/news/student-success/academic-life/2026/12/03/state-college-student-experience", "s": "In the survey, 34% of students said AI helped them do academic work more efficiently, and 25% said they change how they write to avoid false AI-detector flags.", "d": "DEC 3", "th": ["literacy", "sector"]},
+    {"t": "Late Fall Brings Cuts and Buyouts", "u": "https://www.insidehighered.com/news/business/cost-cutting/2026/12/03/late-fall-brings-cuts-and-buyouts", "s": "A roundup of November cuts, including 75 jobs at USC's medical school and buyout offers to 158 University of Maine faculty.", "d": "DEC 3", "th": ["sector"]},
+    {"t": "College Board Investigates AI Hack", "u": "https://www.insidehighered.com/news/quick-takes/2026/11/30/college-board-investigates-ai-hack", "s": "The College Board says attackers used sophisticated AI tools to get basic account information for some users, and that it has no evidence test scores were accessed.", "d": "NOV 30", "th": ["security"]},
+    {"t": "Students Say They Don't Use AI in Harmful Ways, but Peers Do", "u": "https://www.insidehighered.com/news/students/academics/2026/11/25/students-say-they-dont-use-ai-harmful-ways-peers-do", "s": "In an NBER working paper, 23% of students said they use AI to draft essays, while 54% said their peers do.", "d": "NOV 25", "th": ["literacy"]}
+   ]},
+  {"name": "ISTE", "dom": "iste.org", "icon": "ti-users-group",
+   "note": "No new dated ISTE news; upcoming ISTELive 27 deadlines are shown.",
+   "arts": [
+    {"t": "Transformational Leaders — take the stage at ISTELive '27", "u": "https://conference.iste.org/2027/leaders/", "s": "A new leadership-only track at ISTELive 27 is taking applications through Dec. 31, 2026.", "d": "DUE DEC 31"},
+    {"t": "Present at ISTELive", "u": "https://conference.iste.org/present/", "s": "Presenters hear back Dec. 1–9; late submissions are still open for Creativity Experiences and Playgrounds.", "d": "DEC 1–9"},
+    {"t": "ISTELive 27 FAQs", "u": "https://conference.iste.org/2027/about/faq.php", "s": "ISTELive 27 runs June 27–30, 2027, in Boston with a virtual option, and registration opens in December."}
+   ]},
+  {"name": "Brookings (Education Technology)", "dom": "brookings.edu", "icon": "ti-building-community",
+   "note": "No edtech items dated December; recent related commentary is shown.",
+   "arts": [
+    {"t": "Enhancing student agency through school AI councils", "u": "https://www.brookings.edu/articles/enhancing-student-agency-through-school-ai-councils/", "s": "Recommends that every school set up a student AI council, starting in the 2026–27 school year.", "th": ["aigov"]},
+    {"t": "What the research shows about generative AI in tutoring", "u": "https://www.brookings.edu/articles/what-the-research-shows-about-generative-ai-in-tutoring/", "s": "Reviews the research evidence on generative AI used for tutoring.", "th": ["evidence"]},
+    {"t": "Redesigning California's education systems for an AI world (report)", "u": "https://www.brookings.edu/wp-content/uploads/2026/11/REPORT_Redesigning-Californias-education-systems-for-an-AI-world_2026_11_25.pdf", "s": "Finds that narrow AI use tied to good pedagogy helps learning while open-ended use can undermine it, and recommends AI literacy in teacher preparation.", "d": "NOV 25", "th": ["literacy"]},
+    {"t": "AI's future for students is in our hands", "u": "https://www.brookings.edu/articles/ais-future-for-students-is-in-our-hands/", "s": "Commentary connected to the Global Task Force on AI in Education."}
+   ]},
+  {"name": "EdTech Digest", "dom": "edtechdigest.com", "icon": "ti-article",
+   "arts": [
+    {"t": "The Next Phase of AI Adoption in Higher Education Starts With Governance", "u": "https://www.edtechdigest.com/2026/12/03/the-next-phase-of-ai-adoption-in-higher-education-starts-with-governance/", "s": "Cites a Jenzabar survey in which only 25% of respondents said their institution has a formal, institution-wide AI policy.", "d": "DEC 3", "tag": "new", "th": ["aigov"]},
+    {"t": "Paving the Way for the Next-Generation Digital Workforce", "u": "https://www.edtechdigest.com/2026/12/03/paving-the-way-for-the-next-generation-digital-workforce/", "s": "Urges colleges to use industry-sponsored capstones and simulations to build decision-making skills as AI reshapes work.", "d": "DEC 3", "tag": "new", "th": ["workforce"]},
+    {"t": "Align — Try On a Career Before Choosing One", "u": "https://www.edtechdigest.com/2026/12/03/align-try-on-a-career-before-choosing-one/", "s": "Profiles a free, student-founded career exploration platform where students try simulated job tasks.", "d": "DEC 3", "tag": "new", "th": ["workforce"]},
+    {"t": "The Success of New Campus Technology Projects Depends on People, Not Software", "u": "https://www.edtechdigest.com/2026/12/02/the-success-of-new-campus-technology-projects-depends-on-people-not-software/", "s": "Argues that campus technology projects succeed or fail on change management and staff buy-in.", "d": "DEC 2"}
+   ]}
+ ]
+}
