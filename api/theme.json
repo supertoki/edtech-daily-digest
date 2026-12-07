@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-04T12:08:16Z",
+  "generatedAt": "2026-12-07T12:07:30Z",
   "daily": {
-    "date": "2026-12-04",
-    "topThemeKey": "sector",
-    "topThemeTitle": "Sector Strain & Standards Work",
-    "topThemeBody": "Cuts and buyouts continue across higher ed. 1EdTech's LTI, CASE and Edu-API groups meet next week, and Ed-Fi ships Admin API 2.4.",
+    "date": "2026-12-07",
+    "topThemeKey": "infra",
+    "topThemeTitle": "Infrastructure & Data Readiness",
+    "topThemeBody": "Network readiness for IP bells and paging, help-desk data to reduce digital friction, and Ed-Fi's real-time state data stories.",
     "themes": [
       {
-        "k": "sector",
-        "title": "Sector Strain & Standards Work",
+        "k": "infra",
+        "title": "Infrastructure & Data Readiness",
         "weight": 8
       },
       {
-        "k": "aigov",
-        "title": "AI Governance Gaps",
-        "weight": 6
+        "k": "teach",
+        "title": "Teachers in the Loop",
+        "weight": 7
       },
       {
-        "k": "literacy",
-        "title": "AI Literacy & Classroom Practice",
-        "weight": 6
+        "k": "work",
+        "title": "AI-Era Workforce Skills",
+        "weight": 5
       },
       {
-        "k": "evidence",
-        "title": "Evidence & Vendor Accountability",
+        "k": "trust",
+        "title": "Vendor Trust & Student Data",
         "weight": 4
       },
       {
-        "k": "workforce",
-        "title": "Career & Workforce Readiness",
-        "weight": 4
+        "k": "fin",
+        "title": "Campus Finances & Fraud",
+        "weight": 3
       },
       {
-        "k": "security",
-        "title": "Security & Networks",
-        "weight": 4
+        "k": "fed",
+        "title": "Federal Policy Shifts",
+        "weight": 2
       }
     ]
   },
   "heroWeek": {
-    "weekKey": "2026-11-30",
-    "weekRange": "11/30-12/6",
+    "weekKey": "2026-12-07",
+    "weekRange": "12/7-12/13",
     "status": "pending",
     "displayedWeek": "2026-11-23",
     "currentImage": "assets/illustrations/hero-2026-11-23.webp",
     "styleGuideUrl": "https://supertoki.github.io/edtech-daily-digest/api/hero-style.json",
-    "themeKey": "standards",
-    "themeTitle": "Interoperability & Standards",
-    "themeBody": "The QTI survey closes today. Next come LTI Community Day (Dec. 1), the CLR 2.0 showcase (Dec. 3) and the Dec. 31 LTI 1.3 cutover.",
+    "themeKey": "aigov",
+    "themeTitle": "AI Governance Gaps",
+    "themeBody": "Only 25% of institutions report a formal AI policy, and SUNY's Dec. 31 deadline is close. Brookings wants student AI councils in every school.",
     "themeProp": "the graduated-AI network mascot with no extra prop",
-    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: Interoperability & Standards - The QTI survey closes today. Next come LTI Community Day (Dec. 1), the CLR 2.0 showcase (Dec. 3) and the Dec. 31 LTI 1.3 cutover.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
+    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: AI Governance Gaps - Only 25% of institutions report a formal AI policy, and SUNY's Dec. 31 deadline is close. Brookings wants student AI councils in every school.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
   }
 }
