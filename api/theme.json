@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-07T12:07:30Z",
+  "generatedAt": "2026-12-08T12:07:20Z",
   "daily": {
-    "date": "2026-12-07",
-    "topThemeKey": "infra",
-    "topThemeTitle": "Infrastructure & Data Readiness",
-    "topThemeBody": "Network readiness for IP bells and paging, help-desk data to reduce digital friction, and Ed-Fi's real-time state data stories.",
+    "date": "2026-12-08",
+    "topThemeKey": "gov",
+    "topThemeTitle": "AI Governance Deadlines",
+    "topThemeBody": "Only 25% of colleges have a formal AI policy, SUNY campuses face a Dec. 31 deadline, and Microsoft's school AI pledge sets vendor expectations.",
     "themes": [
       {
-        "k": "infra",
-        "title": "Infrastructure & Data Readiness",
-        "weight": 8
+        "k": "gov",
+        "title": "AI Governance Deadlines",
+        "weight": 7
       },
       {
         "k": "teach",
-        "title": "Teachers in the Loop",
+        "title": "Teaching With (and Around) AI",
         "weight": 7
       },
       {
         "k": "work",
-        "title": "AI-Era Workforce Skills",
-        "weight": 5
+        "title": "Human Skills for an AI Economy",
+        "weight": 6
       },
       {
-        "k": "trust",
-        "title": "Vendor Trust & Student Data",
-        "weight": 4
+        "k": "ops",
+        "title": "Lean IT & Classroom Hardware",
+        "weight": 6
       },
       {
-        "k": "fin",
-        "title": "Campus Finances & Fraud",
-        "weight": 3
+        "k": "sec",
+        "title": "Cybersecurity & Aid Fraud",
+        "weight": 2
       },
       {
         "k": "fed",
