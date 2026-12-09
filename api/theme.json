@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-08T12:07:20Z",
+  "generatedAt": "2026-12-09T12:07:35Z",
   "daily": {
-    "date": "2026-12-08",
-    "topThemeKey": "gov",
-    "topThemeTitle": "AI Governance Deadlines",
-    "topThemeBody": "Only 25% of colleges have a formal AI policy, SUNY campuses face a Dec. 31 deadline, and Microsoft's school AI pledge sets vendor expectations.",
+    "date": "2026-12-09",
+    "topThemeKey": "ops",
+    "topThemeTitle": "Fragile Infrastructure",
+    "topThemeBody": "A month of outages and cyberattacks, AI-era security threats and understaffed district IT teams test how resilient schools and colleges are.",
     "themes": [
       {
-        "k": "gov",
-        "title": "AI Governance Deadlines",
-        "weight": 7
-      },
-      {
-        "k": "teach",
-        "title": "Teaching With (and Around) AI",
-        "weight": 7
-      },
-      {
-        "k": "work",
-        "title": "Human Skills for an AI Economy",
-        "weight": 6
-      },
-      {
         "k": "ops",
-        "title": "Lean IT & Classroom Hardware",
-        "weight": 6
+        "title": "Fragile Infrastructure",
+        "weight": 8
       },
       {
-        "k": "sec",
-        "title": "Cybersecurity & Aid Fraud",
-        "weight": 2
+        "k": "safe",
+        "title": "AI Safety Commitments",
+        "weight": 7
       },
       {
-        "k": "fed",
-        "title": "Federal Policy Shifts",
+        "k": "ready",
+        "title": "AI Readiness Starts Early",
+        "weight": 7
+      },
+      {
+        "k": "part",
+        "title": "Vendor–School Accountability",
+        "weight": 5
+      },
+      {
+        "k": "equity",
+        "title": "Access vs. Opportunity",
+        "weight": 3
+      },
+      {
+        "k": "fund",
+        "title": "Funding Campus AI",
         "weight": 2
       }
     ]
