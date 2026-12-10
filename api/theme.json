@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-09T12:07:35Z",
+  "generatedAt": "2026-12-10T12:07:47Z",
   "daily": {
-    "date": "2026-12-09",
-    "topThemeKey": "ops",
-    "topThemeTitle": "Fragile Infrastructure",
-    "topThemeBody": "A month of outages and cyberattacks, AI-era security threats and understaffed district IT teams test how resilient schools and colleges are.",
+    "date": "2026-12-10",
+    "topThemeKey": "loop",
+    "topThemeTitle": "Teachers in the Loop",
+    "topThemeBody": "Researchers and educators say human judgment must check AI, from correcting AI-generated math problems to designing lessons that build critical thinking.",
     "themes": [
       {
-        "k": "ops",
-        "title": "Fragile Infrastructure",
-        "weight": 8
-      },
-      {
-        "k": "safe",
-        "title": "AI Safety Commitments",
+        "k": "loop",
+        "title": "Teachers in the Loop",
         "weight": 7
       },
       {
-        "k": "ready",
-        "title": "AI Readiness Starts Early",
+        "k": "guard",
+        "title": "AI Guardrails",
         "weight": 7
       },
       {
-        "k": "part",
-        "title": "Vendor–School Accountability",
-        "weight": 5
+        "k": "fit",
+        "title": "Right-Sized Systems",
+        "weight": 6
       },
       {
-        "k": "equity",
-        "title": "Access vs. Opportunity",
+        "k": "free",
+        "title": "Academic Freedom & Equity",
+        "weight": 4
+      },
+      {
+        "k": "build",
+        "title": "Build vs. Buy",
         "weight": 3
       },
       {
-        "k": "fund",
-        "title": "Funding Campus AI",
-        "weight": 2
+        "k": "fac",
+        "title": "Faculty Under Pressure",
+        "weight": 1
       }
     ]
   },
