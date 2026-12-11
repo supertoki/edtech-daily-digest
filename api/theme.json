@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-10T12:07:47Z",
+  "generatedAt": "2026-12-11T12:07:21Z",
   "daily": {
-    "date": "2026-12-10",
-    "topThemeKey": "loop",
-    "topThemeTitle": "Teachers in the Loop",
-    "topThemeBody": "Researchers and educators say human judgment must check AI, from correcting AI-generated math problems to designing lessons that build critical thinking.",
+    "date": "2026-12-11",
+    "topThemeKey": "gov",
+    "topThemeTitle": "Governance Before Scale",
+    "topThemeBody": "Only about a quarter of colleges report a formal AI policy; vendors and researchers are publishing safety guides and guardrails.",
     "themes": [
       {
-        "k": "loop",
-        "title": "Teachers in the Loop",
+        "k": "gov",
+        "title": "Governance Before Scale",
+        "weight": 8
+      },
+      {
+        "k": "use",
+        "title": "Use Over Access",
         "weight": 7
       },
       {
-        "k": "guard",
-        "title": "AI Guardrails",
-        "weight": 7
-      },
-      {
-        "k": "fit",
-        "title": "Right-Sized Systems",
+        "k": "load",
+        "title": "Stretched Staff",
         "weight": 6
       },
       {
-        "k": "free",
-        "title": "Academic Freedom & Equity",
+        "k": "work",
+        "title": "AI and the Workforce",
+        "weight": 5
+      },
+      {
+        "k": "sec",
+        "title": "AI-Era Security",
         "weight": 4
       },
       {
-        "k": "build",
-        "title": "Build vs. Buy",
-        "weight": 3
-      },
-      {
-        "k": "fac",
-        "title": "Faculty Under Pressure",
-        "weight": 1
+        "k": "fund",
+        "title": "AI Money Arrives",
+        "weight": 2
       }
     ]
   },
