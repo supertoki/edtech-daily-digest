@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-11T12:07:21Z",
+  "generatedAt": "2026-12-14T12:07:34Z",
   "daily": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "topThemeKey": "gov",
-    "topThemeTitle": "Governance Before Scale",
-    "topThemeBody": "Only about a quarter of colleges report a formal AI policy; vendors and researchers are publishing safety guides and guardrails.",
+    "topThemeTitle": "AI Accountability",
+    "topThemeBody": "Microsoft's school AI pledge, Brookings' call for staged pilots and the Education Department's AI review of civil rights complaints all test who sets the guardrails.",
     "themes": [
       {
         "k": "gov",
-        "title": "Governance Before Scale",
-        "weight": 8
+        "title": "AI Accountability",
+        "weight": 7
+      },
+      {
+        "k": "data",
+        "title": "Systems and Data",
+        "weight": 7
+      },
+      {
+        "k": "pd",
+        "title": "Teachers Need Training",
+        "weight": 6
+      },
+      {
+        "k": "sec",
+        "title": "The Year of the Hack",
+        "weight": 5
       },
       {
         "k": "use",
         "title": "Use Over Access",
-        "weight": 7
-      },
-      {
-        "k": "load",
-        "title": "Stretched Staff",
-        "weight": 6
-      },
-      {
-        "k": "work",
-        "title": "AI and the Workforce",
         "weight": 5
       },
       {
-        "k": "sec",
-        "title": "AI-Era Security",
-        "weight": 4
-      },
-      {
         "k": "fund",
-        "title": "AI Money Arrives",
-        "weight": 2
+        "title": "Money and Enrollment",
+        "weight": 4
       }
     ]
   },
   "heroWeek": {
-    "weekKey": "2026-12-07",
-    "weekRange": "12/7-12/13",
+    "weekKey": "2026-12-14",
+    "weekRange": "12/14-12/20",
     "status": "pending",
     "displayedWeek": "2026-11-23",
     "currentImage": "assets/illustrations/hero-2026-11-23.webp",
     "styleGuideUrl": "https://supertoki.github.io/edtech-daily-digest/api/hero-style.json",
-    "themeKey": "aigov",
-    "themeTitle": "AI Governance Gaps",
-    "themeBody": "Only 25% of institutions report a formal AI policy, and SUNY's Dec. 31 deadline is close. Brookings wants student AI councils in every school.",
+    "themeKey": "gov",
+    "themeTitle": "AI Accountability",
+    "themeBody": "Microsoft's school AI pledge, Brookings' call for staged pilots and the Education Department's AI review of civil rights complaints all test who sets the guardrails.",
     "themeProp": "the graduated-AI network mascot with no extra prop",
-    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: AI Governance Gaps - Only 25% of institutions report a formal AI policy, and SUNY's Dec. 31 deadline is close. Brookings wants student AI councils in every school.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
+    "promptSeed": "Flat minimal editorial vector illustration for an EdTech digest hero. Theme: AI Accountability - Microsoft's school AI pledge, Brookings' call for staged pilots and the Education Department's AI review of civil rights complaints all test who sets the guardrails.. Follow the published style guide (palette, composition, negative prompt). Centered graduated-AI network mascot on a soft teal disc; one theme prop: the graduated-AI network mascot with no extra prop; airy with negative space; no text."
   }
 }

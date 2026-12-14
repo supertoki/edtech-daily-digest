@@ -1,5 +1,5 @@
 {
-  "target": "2026-12-07",
+  "target": "2026-12-14",
   "displayed": "2026-11-23",
   "current": "2026-11-23",
   "weeks": {
@@ -164,6 +164,12 @@
       "themeTitle": "AI Governance Gaps",
       "themeBody": "Only 25% of institutions report a formal AI policy, and SUNY's Dec. 31 deadline is close. Brookings wants student AI councils in every school.",
       "lockedAt": "2026-12-07T12:07:28Z"
+    },
+    "2026-12-14": {
+      "themeKey": "gov",
+      "themeTitle": "AI Accountability",
+      "themeBody": "Microsoft's school AI pledge, Brookings' call for staged pilots and the Education Department's AI review of civil rights complaints all test who sets the guardrails.",
+      "lockedAt": "2026-12-14T12:07:34Z"
     }
   }
 }
