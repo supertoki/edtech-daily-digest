@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-14T12:07:34Z",
+  "generatedAt": "2026-12-15T12:07:17Z",
   "daily": {
-    "date": "2026-12-14",
-    "topThemeKey": "gov",
-    "topThemeTitle": "AI Accountability",
-    "topThemeBody": "Microsoft's school AI pledge, Brookings' call for staged pilots and the Education Department's AI review of civil rights complaints all test who sets the guardrails.",
+    "date": "2026-12-15",
+    "topThemeKey": "staff",
+    "topThemeTitle": "Thin Staff, Little Training",
+    "topThemeBody": "Districts report understaffed IT teams, and most teachers and faculty still lack formal AI training.",
     "themes": [
       {
-        "k": "gov",
-        "title": "AI Accountability",
+        "k": "staff",
+        "title": "Thin Staff, Little Training",
         "weight": 7
       },
       {
         "k": "data",
-        "title": "Systems and Data",
-        "weight": 7
-      },
-      {
-        "k": "pd",
-        "title": "Teachers Need Training",
+        "title": "Data That Acts",
         "weight": 6
       },
       {
-        "k": "sec",
-        "title": "The Year of the Hack",
+        "k": "gov",
+        "title": "Go Slow, Prove It",
         "weight": 5
       },
       {
-        "k": "use",
-        "title": "Use Over Access",
-        "weight": 5
-      },
-      {
-        "k": "fund",
-        "title": "Money and Enrollment",
+        "k": "lit",
+        "title": "Defining AI Literacy",
         "weight": 4
+      },
+      {
+        "k": "sec",
+        "title": "A Year of Breaches",
+        "weight": 4
+      },
+      {
+        "k": "phone",
+        "title": "Phones and Focus",
+        "weight": 1
       }
     ]
   },
