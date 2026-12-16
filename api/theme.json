@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T12:07:17Z",
+  "generatedAt": "2026-12-16T12:07:17Z",
   "daily": {
-    "date": "2026-12-15",
-    "topThemeKey": "staff",
-    "topThemeTitle": "Thin Staff, Little Training",
-    "topThemeBody": "Districts report understaffed IT teams, and most teachers and faculty still lack formal AI training.",
+    "date": "2026-12-16",
+    "topThemeKey": "optout",
+    "topThemeTitle": "An Off Switch for AI",
+    "topThemeBody": "Education groups, parents and critics want control over AI features and proof that vendor tools help students and protect data.",
     "themes": [
       {
-        "k": "staff",
-        "title": "Thin Staff, Little Training",
-        "weight": 7
+        "k": "optout",
+        "title": "An Off Switch for AI",
+        "weight": 6
       },
       {
         "k": "data",
@@ -17,24 +17,24 @@
         "weight": 6
       },
       {
-        "k": "gov",
-        "title": "Go Slow, Prove It",
+        "k": "access",
+        "title": "Access Isn't Equity",
         "weight": 5
       },
       {
-        "k": "lit",
-        "title": "Defining AI Literacy",
+        "k": "roi",
+        "title": "AI Returns in Doubt",
         "weight": 4
+      },
+      {
+        "k": "rules",
+        "title": "Campus AI Rules",
+        "weight": 3
       },
       {
         "k": "sec",
-        "title": "A Year of Breaches",
-        "weight": 4
-      },
-      {
-        "k": "phone",
-        "title": "Phones and Focus",
-        "weight": 1
+        "title": "Security Pressure",
+        "weight": 3
       }
     ]
   },
