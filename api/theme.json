@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-16T12:07:17Z",
+  "generatedAt": "2026-12-17T12:07:28Z",
   "daily": {
-    "date": "2026-12-16",
-    "topThemeKey": "optout",
-    "topThemeTitle": "An Off Switch for AI",
-    "topThemeBody": "Education groups, parents and critics want control over AI features and proof that vendor tools help students and protect data.",
+    "date": "2026-12-17",
+    "topThemeKey": "fit",
+    "topThemeTitle": "Systems That Fit",
+    "topThemeBody": "Smarter procurement, tools built for small and rural schools, and connected state data help limited budgets go further.",
     "themes": [
       {
-        "k": "optout",
-        "title": "An Off Switch for AI",
+        "k": "fit",
+        "title": "Systems That Fit",
+        "weight": 9
+      },
+      {
+        "k": "reliance",
+        "title": "Learning vs. Reliance",
         "weight": 6
-      },
-      {
-        "k": "data",
-        "title": "Data That Acts",
-        "weight": 6
-      },
-      {
-        "k": "access",
-        "title": "Access Isn't Equity",
-        "weight": 5
-      },
-      {
-        "k": "roi",
-        "title": "AI Returns in Doubt",
-        "weight": 4
-      },
-      {
-        "k": "rules",
-        "title": "Campus AI Rules",
-        "weight": 3
       },
       {
         "k": "sec",
-        "title": "Security Pressure",
-        "weight": 3
+        "title": "Safety and Security",
+        "weight": 6
+      },
+      {
+        "k": "optout",
+        "title": "An AI Off Switch",
+        "weight": 2
+      },
+      {
+        "k": "rules",
+        "title": "Rules for AI on Campus",
+        "weight": 2
+      },
+      {
+        "k": "trust",
+        "title": "Family Trust",
+        "weight": 2
       }
     ]
   },
