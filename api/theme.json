@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T12:07:28Z",
+  "generatedAt": "2026-12-18T12:07:23Z",
   "daily": {
-    "date": "2026-12-17",
-    "topThemeKey": "fit",
-    "topThemeTitle": "Systems That Fit",
-    "topThemeBody": "Smarter procurement, tools built for small and rural schools, and connected state data help limited budgets go further.",
+    "date": "2026-12-18",
+    "topThemeKey": "equity",
+    "topThemeTitle": "Access Isn't Equity",
+    "topThemeBody": "Columns on rural schools, small districts and family communication argue tools must fit real conditions to deliver equal opportunity.",
     "themes": [
       {
-        "k": "fit",
-        "title": "Systems That Fit",
-        "weight": 9
-      },
-      {
-        "k": "reliance",
-        "title": "Learning vs. Reliance",
+        "k": "equity",
+        "title": "Access Isn't Equity",
         "weight": 6
       },
       {
-        "k": "sec",
-        "title": "Safety and Security",
-        "weight": 6
+        "k": "assess",
+        "title": "Assessment Rethought",
+        "weight": 5
+      },
+      {
+        "k": "data",
+        "title": "Data for Accountability",
+        "weight": 5
+      },
+      {
+        "k": "cyber",
+        "title": "The Year of the Hack",
+        "weight": 3
+      },
+      {
+        "k": "review",
+        "title": "2026 in Review",
+        "weight": 3
       },
       {
         "k": "optout",
-        "title": "An AI Off Switch",
-        "weight": 2
-      },
-      {
-        "k": "rules",
-        "title": "Rules for AI on Campus",
-        "weight": 2
-      },
-      {
-        "k": "trust",
-        "title": "Family Trust",
+        "title": "AI Off by Choice",
         "weight": 2
       }
     ]
