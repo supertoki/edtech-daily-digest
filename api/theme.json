@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-21T12:07:27Z",
+  "generatedAt": "2026-12-22T12:09:42Z",
   "daily": {
-    "date": "2026-12-21",
-    "topThemeKey": "ahead",
-    "topThemeTitle": "Turning Toward 2027",
-    "topThemeBody": "Year-end retrospectives give way to 2027 predictions, conference deadlines and programs launching next year.",
+    "date": "2026-12-22",
+    "topThemeKey": "rules",
+    "topThemeTitle": "AI Rules Come Due",
+    "topThemeBody": "SUNY's Dec. 31 guideline deadline and Google's coming Search controls turn AI debates into concrete policy.",
     "themes": [
       {
-        "k": "ahead",
-        "title": "Turning Toward 2027",
+        "k": "rules",
+        "title": "AI Rules Come Due",
         "weight": 8
       },
       {
-        "k": "controls",
-        "title": "Schools Set the AI Terms",
-        "weight": 6
-      },
-      {
-        "k": "data",
-        "title": "Data That Acts Sooner",
-        "weight": 6
-      },
-      {
-        "k": "agents",
-        "title": "The Agent Took the Class",
+        "k": "capacity",
+        "title": "Doing More With Less",
         "weight": 5
       },
       {
-        "k": "writing",
-        "title": "Writing & Teaching Rethought",
+        "k": "human",
+        "title": "Connection Before Correction",
         "weight": 4
       },
       {
-        "k": "money",
-        "title": "Tighter Budgets, Smarter Spend",
-        "weight": 4
+        "k": "access",
+        "title": "Low-Tech, Wider Access",
+        "weight": 3
+      },
+      {
+        "k": "security",
+        "title": "After a Year of Breaches",
+        "weight": 3
+      },
+      {
+        "k": "trust",
+        "title": "Accountability for Online Programs",
+        "weight": 2
       }
     ]
   },
