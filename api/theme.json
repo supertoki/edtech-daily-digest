@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-23T12:07:13Z",
+  "generatedAt": "2026-12-24T12:09:49Z",
   "daily": {
-    "date": "2026-12-23",
-    "topThemeKey": "balance",
-    "topThemeTitle": "Tech Where It Earns a Place",
-    "topThemeBody": "Predictions of more pen-and-paper work, low-tech supports and Google's coming AI search controls all point to more deliberate technology use.",
+    "date": "2026-12-24",
+    "topThemeKey": "people",
+    "topThemeTitle": "People First",
+    "topThemeBody": "Year-end reflections credit AI with refocusing attention on human teaching, from classroom relationships to the work of learning to write.",
     "themes": [
       {
-        "k": "balance",
-        "title": "Tech Where It Earns a Place",
-        "weight": 6
-      },
-      {
-        "k": "proof",
-        "title": "Paying for Proof",
+        "k": "people",
+        "title": "People First",
         "weight": 5
       },
       {
-        "k": "funding",
-        "title": "Funding in Limbo",
+        "k": "proof",
+        "title": "Evidence Before Scale",
         "weight": 4
       },
       {
-        "k": "human",
-        "title": "Human Connection Counts",
+        "k": "system",
+        "title": "Whole-System AI Planning",
         "weight": 4
       },
       {
-        "k": "work",
-        "title": "AI and Campus Work",
+        "k": "infra",
+        "title": "Networks and Budgets",
+        "weight": 4
+      },
+      {
+        "k": "trust",
+        "title": "Partnership Is Earned",
         "weight": 3
       },
       {
-        "k": "courts",
-        "title": "Colleges in Court",
+        "k": "accred",
+        "title": "Accreditors Under Pressure",
         "weight": 2
       }
     ]
