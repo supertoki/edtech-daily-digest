@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-24T12:09:49Z",
+  "generatedAt": "2026-12-25T12:07:15Z",
   "daily": {
-    "date": "2026-12-24",
-    "topThemeKey": "people",
-    "topThemeTitle": "People First",
-    "topThemeBody": "Year-end reflections credit AI with refocusing attention on human teaching, from classroom relationships to the work of learning to write.",
+    "date": "2026-12-25",
+    "topThemeKey": "data",
+    "topThemeTitle": "Data That Prompts Action",
+    "topThemeBody": "Indiana and Tennessee show how shared data standards can replace manual work and get information to educators sooner.",
     "themes": [
       {
-        "k": "people",
-        "title": "People First",
-        "weight": 5
-      },
-      {
-        "k": "proof",
-        "title": "Evidence Before Scale",
+        "k": "data",
+        "title": "Data That Prompts Action",
         "weight": 4
       },
       {
-        "k": "system",
-        "title": "Whole-System AI Planning",
-        "weight": 4
-      },
-      {
-        "k": "infra",
-        "title": "Networks and Budgets",
-        "weight": 4
-      },
-      {
-        "k": "trust",
-        "title": "Partnership Is Earned",
+        "k": "human",
+        "title": "Humans Keep the Final Say",
         "weight": 3
       },
       {
-        "k": "accred",
-        "title": "Accreditors Under Pressure",
+        "k": "rules",
+        "title": "Washington Rewrites the Rules",
+        "weight": 3
+      },
+      {
+        "k": "policy",
+        "title": "AI Policy Comes Due",
+        "weight": 3
+      },
+      {
+        "k": "curric",
+        "title": "Expert-Built Curriculum",
+        "weight": 2
+      },
+      {
+        "k": "lead",
+        "title": "Support for New Leaders",
         "weight": 2
       }
     ]

@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-25",
+  "dateLabel": "DECEMBER 25, 2026",
+  "headline": "Expertise Before Automation",
+  "thesis": "On a quiet Christmas Day, an EdSurge essay's case for <b>expert-built curriculum over AI-made lessons</b> leads a digest about keeping human judgment in charge.",
+  "summary": "No items dated Christmas Eve or Christmas Day turned up in our 11 sources, so today's digest leads with recent pieces we had not yet covered. In an EdSurge opinion essay, Court Shuller argues that <b>expert-written curriculum delivers more than AI-generated lessons</b>, even when AI is cheaper. EdSurge's podcast recap of 2026 offers leaders simpler advice: <b>start before you feel ready</b>, and keep people checking the machine's work. A new Cloud Security Alliance framework makes a similar point about AI agents, giving <b>humans the final say on high-impact actions</b>. In higher ed, Congress has sent a <b>college sports overhaul</b> to the president's desk. Two deadlines fall on Dec. 31: SUNY campuses' AI guidelines and applications for ISTE's new leadership track.",
+  "footnote": "Compiled from 11 curated edtech sources · DECEMBER 25, 2026 · Direct site fetches were blocked in this run, so items were gathered via web search summaries; no items dated Dec. 24–25 were found, so NEW marks items dated Dec. 23 that are appearing here for the first time; other items are recent, evergreen or upcoming.",
+  "themes": [
+    {
+      "k": "curric",
+      "icon": "ti-book-2",
+      "title": "Expert-Built Curriculum",
+      "body": "An EdSurge essay argues that <b>carefully sequenced, expert-written materials</b> beat AI-generated lessons, and a Boston College researcher says how technology is used matters more than the tool."
+    },
+    {
+      "k": "human",
+      "icon": "ti-user-check",
+      "title": "Humans Keep the Final Say",
+      "body": "From a teacher who has colleagues check an AI grader's scores to a security framework for AI agents, the advice is to <b>keep people responsible for consequential decisions</b>."
+    },
+    {
+      "k": "rules",
+      "icon": "ti-gavel",
+      "title": "Washington Rewrites the Rules",
+      "body": "Congress <b>passed a college sports overhaul</b>, and the Education Department continues to put pressure on accreditors."
+    },
+    {
+      "k": "policy",
+      "icon": "ti-clipboard-check",
+      "title": "AI Policy Comes Due",
+      "body": "SUNY's <b>Dec. 31 deadline for campus AI guidelines</b> arrives as Google prepares to give schools an off switch for AI search."
+    },
+    {
+      "k": "data",
+      "icon": "ti-database",
+      "title": "Data That Prompts Action",
+      "body": "Indiana and Tennessee show how <b>shared data standards</b> can replace manual work and get information to educators sooner."
+    },
+    {
+      "k": "lead",
+      "icon": "ti-users",
+      "title": "Support for New Leaders",
+      "body": "Year-end advice centers on <b>starting small and mentoring early</b>, while ISTE recruits for a new leadership track."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Education Technology Insights",
+      "dom": "educationtechnologyinsights.com",
+      "icon": "ti-news",
+      "note": "No dated news confirmed; evergreen features listed, some of them vendor-focused.",
+      "arts": [
+        {
+          "t": "Keeping Montessori Curriculum Work in One Place",
+          "u": "https://www.educationtechnologyinsights.com/deep-dive/keeping-montessori-curriculum-work-in-one-place-nid-3929.html",
+          "s": "A feature on software that keeps Montessori lesson plans, materials and progress records together."
+        },
+        {
+          "t": "Redefining Learning: Structural Challenges of Online Education Across Europe",
+          "u": "https://www.educationtechnologyinsights.com/news/redefining-learning-structural-challenges-of-online-education-across-europe-nid-3685.html",
+          "s": "An overview of the structural hurdles facing online education in Europe."
+        },
+        {
+          "t": "AI-Powered Learning Trends: Improving Digital Training Experiences",
+          "u": "https://www.educationtechnologyinsights.com/news/aipowered-learning-trends-improving-digital-training-experiences-nid-3985.html",
+          "s": "Looks at training platforms that use AI to recommend content based on individual needs and performance data."
+        }
+      ]
+    },
+    {
+      "name": "1EdTech Events",
+      "dom": "1edtech.org",
+      "icon": "ti-calendar-event",
+      "note": "No new announcements found; upcoming events listed.",
+      "arts": [
+        {
+          "t": "CASE Best Practices for Global HED and Workforce Project Group",
+          "u": "https://www.1edtech.org/events/case-best-practices-for-global-hed-and-workforce-project-group-meeting",
+          "s": "The group meets Wednesdays at 11 a.m. ET, with January sessions on the 6th and 20th.",
+          "d": "JAN 6"
+        },
+        {
+          "t": "1EdTech London Summit 2027",
+          "u": "https://www.1edtech.org/events",
+          "s": "The events calendar lists an all-day London summit on Jan. 19.",
+          "d": "JAN 19"
+        },
+        {
+          "t": "Webinar: What We Learned About QTI and Digital Assessment",
+          "u": "https://www.1edtech.org/events",
+          "s": "A one-hour session at 11 a.m. ET on QTI, 1EdTech's standard for exchanging test questions and results.",
+          "d": "JAN 27"
+        },
+        {
+          "t": "1EdTech in 30: Making the Most of Your 1EdTech Membership",
+          "u": "https://www.1edtech.org/events/1edtech-in-30-making-the-most-of-your-1edtech-membership-member-only-webinar",
+          "s": "A members-only webinar at 11:30 a.m. ET.",
+          "d": "FEB 2"
+        },
+        {
+          "t": "Learning Impact Conference 2027",
+          "u": "https://www.1edtech.org/event/li/2027",
+          "s": "The San Antonio conference is being held together with the Digital Credentials Summit for the first time.",
+          "d": "FEB 8–10"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Week",
+      "dom": "edtechweek.com",
+      "icon": "ti-confetti",
+      "note": "Off-season; program pages listed.",
+      "arts": [
+        {
+          "t": "EdTech Week 2027",
+          "u": "https://www.edtechweek.com/",
+          "s": "The annual New York City gathering returns in October 2027; exact dates have not been confirmed.",
+          "d": "OCT 2027"
+        },
+        {
+          "t": "GHP Emerging Awards",
+          "u": "https://www.edtechweek.com/ghp-emerging",
+          "s": "Applications for the 2027 awards for emerging edtech companies are due Aug. 1, 2027.",
+          "d": "DUE AUG 1"
+        },
+        {
+          "t": "Shark Tank",
+          "u": "https://www.edtechweek.com/sharktank",
+          "s": "EdTech Week's startup pitch competition, in which participating investors collectively pledge $250,000."
+        }
+      ]
+    },
+    {
+      "name": "Ed-Fi Impact Stories",
+      "dom": "ed-fi.org",
+      "icon": "ti-database",
+      "note": "No stories dated this week found; the Indiana readiness story is undated and appears here for the first time this month.",
+      "arts": [
+        {
+          "t": "From Framework to Insight: How Indiana Tracks Student Readiness",
+          "u": "https://www.ed-fi.org/resources/impact-stories/from-framework-to-insight-how-indiana-tracks-student-readiness/",
+          "s": "Indiana GPS uses the Ed-Fi Data Standard to turn the state's graduate profile into readiness indicators that are consistent across districts.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "Big Ideas, Real Progress: Five Takeaways from Summit 2026",
+          "u": "https://www.ed-fi.org/resources/ideas-and-innovation/big-ideas-real-progress-five-takeaways-from-summit-2026/",
+          "s": "Tennessee and Pearson processed three million assessment records five weeks sooner than under the previous process.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "How Indiana Uses Attendance Data to Help Schools Act Sooner",
+          "u": "https://www.ed-fi.org/resources/impact-stories/how-indiana-uses-attendance-data-to-help-schools-act-sooner/",
+          "s": "Ed-Fi links a statewide dashboard to a drop in chronic absenteeism from 21.1% to 17.8% over two years.",
+          "th": [
+            "data"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdSurge",
+      "dom": "edsurge.com",
+      "icon": "ti-bolt",
+      "arts": [
+        {
+          "t": "Why an AI-Infused Curriculum Won’t Help Most Students",
+          "u": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+          "s": "In an opinion essay, Court Shuller argues that AI savings are unlikely to match the value of expert-written curriculum that builds knowledge across years.",
+          "d": "DEC 23",
+          "tag": "new",
+          "th": [
+            "curric"
+          ]
+        },
+        {
+          "t": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+          "u": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
+          "s": "A podcast recap urges leaders to begin with a single web page of basics, support new teachers from day one and keep people checking AI's work.",
+          "d": "DEC 23",
+          "tag": "new",
+          "th": [
+            "human",
+            "lead"
+          ]
+        },
+        {
+          "t": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
+          "u": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+          "s": "Part 2 of EdSurge's year-end series: teachers, researchers and executives say they valued people most, along with the hard questions technology raised.",
+          "d": "DEC 23"
+        },
+        {
+          "t": "What’s Ahead for Education and Edtech in 2027",
+          "u": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+          "s": "Part 1: contributors predict more outcomes-based contracts, teachers building their own software with AI, and a pullback from technology in some classrooms.",
+          "d": "DEC 22"
+        }
+      ]
+    },
+    {
+      "name": "THE Journal",
+      "dom": "thejournal.com",
+      "icon": "ti-device-laptop",
+      "note": "No items dated Dec. 21–25 found; recent December coverage listed.",
+      "arts": [
+        {
+          "t": "New CSA Framework Puts Identity, Policy Enforcement, and Human Oversight at the Center of AI Agent Security",
+          "u": "https://thejournal.com/articles/2026/12/15/new-csa-framework-puts-identity-policy-enforcement-and-human-oversight-at-the-center.aspx",
+          "s": "The Cloud Security Alliance says high-impact agent actions should wait for a verified human decision, and that silence never counts as consent.",
+          "d": "DEC 15",
+          "th": [
+            "human"
+          ]
+        },
+        {
+          "t": "Google Reverses Course on AI Search Controls for K–12 Schools",
+          "u": "https://thejournal.com/articles/2026/12/17/google-reverses-course-on-ai-search-controls-for-k-12-schools.aspx",
+          "s": "New admin controls, arriving in the coming months, let schools disable AI Overviews and AI Mode while keeping standard Google Search.",
+          "d": "DEC 17",
+          "th": [
+            "policy"
+          ]
+        },
+        {
+          "t": "3 Ways to Make the Most of K-12 Tech Investments Amid Declining Enrollment",
+          "u": "https://thejournal.com/articles/2026/12/09/3-ways-to-make-the-most-of-k-12-tech-investments-amid-declining-enrollment.aspx",
+          "s": "Recommends facility plan reviews, technology audits and expanded teacher training as enrollment falls.",
+          "d": "DEC 9"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Magazine",
+      "dom": "edtechmagazine.com",
+      "icon": "ti-book-2",
+      "note": "No items dated Dec. 23–25 found; recent coverage and a June explainer tied to a year-end deadline listed.",
+      "arts": [
+        {
+          "t": "How Technology Can Support Creativity and Critical Thinking in the K–12 Classroom",
+          "u": "https://edtechmagazine.com/k12/article/2026/12/how-technology-can-support-creativity-and-critical-thinking-k-12-classroom",
+          "s": "Drawing on a survey of more than 17,000 teachers, Boston College's Damian Bebell argues that how technology is used matters more than the tool.",
+          "d": "DEC 9",
+          "lvl": "K-12",
+          "th": [
+            "curric"
+          ]
+        },
+        {
+          "t": "E-Rate Program Review: Next Steps for 2027",
+          "u": "https://edtechmagazine.com/k12/article/2026/12/fcc-e-rate-program-review-what-happened-and-what-schools-should-do-next",
+          "s": "The FCC has not said when or whether it will act on its E-Rate review; most of the 3,000-plus comments were positive, and the 2027 eligible services list is little changed.",
+          "d": "DEC 22",
+          "lvl": "K-12"
+        },
+        {
+          "t": "What SUNY’s AI Policy Means for Higher Ed IT Leaders",
+          "u": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon",
+          "s": "SUNY's 64 campuses face a Dec. 31 deadline for new AI guidelines, with a possible two-month extension.",
+          "d": "DUE DEC 31",
+          "lvl": "Higher Ed",
+          "th": [
+            "policy"
+          ]
+        },
+        {
+          "t": "Higher Education Cybersecurity: A Year-Round Playbook",
+          "u": "https://edtechmagazine.com/higher/article/2026/12/higher-education-cybersecurity-year-round-challenge-perfcon",
+          "s": "Treats the academic calendar as a recurring threat cycle, with phishing around the start of term and training that runs all year.",
+          "d": "DEC 9",
+          "lvl": "Higher Ed"
+        }
+      ]
+    },
+    {
+      "name": "Inside Higher Ed",
+      "dom": "insidehighered.com",
+      "icon": "ti-building-bank",
+      "note": "No items dated Dec. 24–25 found; coverage from the past two weeks listed.",
+      "arts": [
+        {
+          "t": "After Years of Lobbying, Congress Passes Sports Overhaul",
+          "u": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
+          "s": "The Senate voted 71–27 for the Protect College Sports Act, which sets federal rules on athlete eligibility, pay and transfers; the president is expected to sign it.",
+          "d": "DEC 20",
+          "th": [
+            "rules"
+          ]
+        },
+        {
+          "t": "ED Restricts APA Accreditation Arm",
+          "u": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+          "s": "The American Psychological Association's commission cannot accredit new programs and has 12 months to show compliance, over its handling of antisemitism complaints; student aid eligibility is not affected.",
+          "d": "DEC 23",
+          "th": [
+            "rules"
+          ]
+        },
+        {
+          "t": "ED Axed ABA’s Recognition. Could Other Accreditors Be Next?",
+          "u": "https://www.insidehighered.com/news/governance/accreditation/2026/12/15/ed-axed-abas-recognition-could-other-accreditors-be-next",
+          "s": "Asks which accreditors could follow after the department ended recognition of the American Bar Association's accrediting arm.",
+          "d": "DEC 15",
+          "th": [
+            "rules"
+          ]
+        },
+        {
+          "t": "2026: The Year of Sustained Disruption in Higher Ed",
+          "u": "https://www.insidehighered.com/news/workplace/staff-issues/2026/12/16/2026-year-sustained-disruption-higher-ed",
+          "s": "A look back at a turbulent year for colleges and their staff.",
+          "d": "DEC 16"
+        }
+      ]
+    },
+    {
+      "name": "ISTE",
+      "dom": "iste.org",
+      "icon": "ti-school",
+      "note": "No items dated this week found; recent ISTE+ASCD posts and an upcoming deadline listed.",
+      "arts": [
+        {
+          "t": "Transformational Leaders at ISTELive '27",
+          "u": "https://conference.iste.org/2027/leaders/",
+          "s": "Applications for ISTE's new leadership track for superintendents, principals and district leaders close Dec. 31.",
+          "d": "DUE DEC 31",
+          "th": [
+            "lead"
+          ]
+        },
+        {
+          "t": "Urging Google to Work With Educators on the Future of AI",
+          "u": "https://www.ascd.org/blogs/google-leave-ai-use-to-educators",
+          "s": "A letter on behalf of more than 50 education organizations objecting to AI search results that schools could not turn off; it predates Google's reversal.",
+          "d": "DEC 10",
+          "th": [
+            "policy"
+          ]
+        },
+        {
+          "t": "Educational Leadership Magazine",
+          "u": "https://www.ascd.org/el",
+          "s": "ASCD's December issue features “How Good Is Your Word?”, a piece on trust.",
+          "d": "DEC 2026"
+        },
+        {
+          "t": "ISTELive 27",
+          "u": "https://conference.iste.org/2027/",
+          "s": "ISTE and ASCD's joint conference comes to Boston June 27–30, 2027.",
+          "d": "JUN 27–30"
+        }
+      ]
+    },
+    {
+      "name": "Brookings (Education Technology)",
+      "dom": "brookings.edu",
+      "icon": "ti-world",
+      "note": "No new publications found this week; recent AI-in-education research listed.",
+      "arts": [
+        {
+          "t": "Redesigning California’s education systems for an AI world",
+          "u": "https://www.brookings.edu/articles/redesigning-californias-education-systems-for-an-ai-world-4-moves-to-prepare-young-people-for-an-uncertain-future/",
+          "s": "Proposes four moves for the state, including tying AI purchases to local transformation plans instead of buying standalone tools.",
+          "d": "NOV 2026"
+        },
+        {
+          "t": "Preparing young people for an AI-driven future: Lessons from California",
+          "u": "https://www.brookings.edu/events/preparing-young-people-for-an-ai-driven-future-lessons-from-california/",
+          "s": "An online event on the California report and its case for redesigning middle and high schools.",
+          "d": "DEC 1",
+          "tag": "old"
+        },
+        {
+          "t": "A new direction for students in an AI world: Prosper, prepare, protect",
+          "u": "https://www.brookings.edu/articles/a-new-direction-for-students-in-an-ai-world-prosper-prepare-protect/",
+          "s": "The global task force report finds AI's risks in education currently overshadow its benefits, but says they can be addressed.",
+          "d": "JAN 2026"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Digest",
+      "dom": "edtechdigest.com",
+      "icon": "ti-article",
+      "note": "No items dated Dec. 24–25 found; recent columns listed.",
+      "arts": [
+        {
+          "t": "Everyone Wants to Be a District Partner. What Does It Actually Take to Be One?",
+          "u": "https://www.edtechdigest.com/2026/12/23/everyone-wants-to-be-a-district-partner-what-does-it-actually-take-to-be-one/",
+          "s": "Katie Stoddard argues that vendors earn the partner label through conduct, such as an honest “not yet” and staying through a difficult rollout.",
+          "d": "DEC 23"
+        },
+        {
+          "t": "In 2027, Technology Will Make K–12 Attendance Teams Bigger",
+          "u": "https://www.edtechdigest.com/2026/12/10/in-2027-technology-will-make-k-12-attendance-teams-bigger/",
+          "s": "Toby Jackson says districts can get much of the value from sharing attendance data before they add AI.",
+          "d": "DEC 10",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "The Beautiful Struggle of Writing",
+          "u": "https://www.edtechdigest.com/2026/12/18/the-beautiful-struggle-of-writing/",
+          "s": "The Writing Revolution's co-CEOs discuss teaching writing and Judy, an AI tool that helps teachers plan while leaving grading to them.",
+          "d": "DEC 18",
+          "th": [
+            "human"
+          ]
+        },
+        {
+          "t": "Why Rural Schools Are the Ultimate Test for Educational Technology",
+          "u": "https://www.edtechdigest.com/2026/12/15/why-rural-schools-are-the-ultimate-test-for-educational-technology/",
+          "s": "Five lessons on building edtech that works with weak connectivity and shared devices.",
+          "d": "DEC 15"
+        }
+      ]
+    }
+  ]
+}
