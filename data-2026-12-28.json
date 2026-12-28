@@ -1,0 +1,434 @@
+{
+  "date": "2026-12-28",
+  "dateLabel": "DECEMBER 28, 2026",
+  "headline": "The AI Readiness Gap",
+  "thesis": "In the last week of 2026, a look back at the year's data shows schools and colleges <b>adopting AI faster than they are preparing for it</b>.",
+  "summary": "No items dated Dec. 26–28 turned up in our 11 sources, so today's digest looks back at 2026 reporting on one question: how ready are schools for the AI they are buying? In CoSN's 2026 survey, <b>about 88% of districts reported AI support initiatives, but only 7% were preparing identity or data storage systems for AI</b>. In higher ed, Instructure's usage data found <b>no AI tool among the 100 most-used Canvas integrations</b>, and just 29% of college technology chiefs said AI returns had met or exceeded expectations. A Brookings commentary argues that success depends on teacher support, infrastructure and measurement more than on the tool. Two deadlines arrive Thursday, Dec. 31: SUNY campuses' AI guidelines and applications for ISTE's new leadership track.",
+  "footnote": "Compiled from 11 curated edtech sources · DECEMBER 28, 2026 · Direct site fetches were blocked in this run, so items were gathered via web search summaries; no items dated Dec. 26–28 were found, so nothing is marked NEW and several items are from earlier in 2026.",
+  "themes": [
+    {
+      "k": "ready",
+      "icon": "ti-stairs-up",
+      "title": "Adoption Outruns Preparation",
+      "body": "CoSN found <b>about 88% of districts with AI support initiatives but only 7% preparing identity or storage systems</b> for it."
+    },
+    {
+      "k": "proof",
+      "icon": "ti-chart-bar",
+      "title": "The Search for Evidence",
+      "body": "From Canvas usage data to outcomes-based contracts, the question is shifting from what AI promises to <b>what it demonstrably does</b>."
+    },
+    {
+      "k": "secure",
+      "icon": "ti-shield-bolt",
+      "title": "AI Raises the Security Stakes",
+      "body": "Three in four CoSN respondents were <b>very concerned about AI-enabled attacks</b>, and new guidance treats AI agents as identities to be managed."
+    },
+    {
+      "k": "voice",
+      "icon": "ti-messages",
+      "title": "Students in the Room",
+      "body": "Brookings proposes <b>student AI councils</b> that test products and review contracts, and a high school senior asks for guidance instead of bans."
+    },
+    {
+      "k": "data",
+      "icon": "ti-database",
+      "title": "Shared Data, Earlier Help",
+      "body": "South Carolina and Michigan show how <b>common data standards</b> help educators reach students sooner."
+    },
+    {
+      "k": "next",
+      "icon": "ti-calendar-event",
+      "title": "The January Runway",
+      "body": "<b>Dec. 31 deadlines</b> at SUNY and ISTE lead into a January of training cohorts, webinars and standards meetings."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Education Technology Insights",
+      "dom": "educationtechnologyinsights.com",
+      "icon": "ti-news",
+      "note": "No dated news confirmed; evergreen features listed.",
+      "arts": [
+        {
+          "t": "Embedding Ethical Principles in K-12 Educational Technology",
+          "u": "https://www.educationtechnologyinsights.com/news/embedding-ethical-principles-in-k-12-educational-technology-nid-3370.html",
+          "s": "A feature on ethics in K-12 technology, including student data and privacy."
+        },
+        {
+          "t": "Meeting the Needs of Educators: Trends in K-12 Professional Development",
+          "u": "https://www.educationtechnologyinsights.com/news/meeting-the-needs-of-educators-trends-in-k12-professional-development-nid-3148.html",
+          "s": "An overview of trends in professional development for K-12 educators."
+        },
+        {
+          "t": "How Learning Analytics in K-12 and Higher Education Assists Teachers",
+          "u": "https://www.educationtechnologyinsights.com/news/how-learning-analytics-in-k12-and-higher-education-assists-teachers--nid-1506.html",
+          "s": "Describes how learning analytics can help teachers spot where students struggle and step in early."
+        }
+      ]
+    },
+    {
+      "name": "1EdTech Events",
+      "dom": "1edtech.org",
+      "icon": "ti-calendar-event",
+      "note": "No new announcements found; upcoming events listed.",
+      "arts": [
+        {
+          "t": "CASE Best Practices for Global HED and Workforce Project Group",
+          "u": "https://www.1edtech.org/events/case-best-practices-for-global-hed-and-workforce-project-group-meeting",
+          "s": "January sessions are listed for the 6th and 20th at 11 a.m. ET.",
+          "d": "JAN 6"
+        },
+        {
+          "t": "LTI Project Group",
+          "u": "https://www.1edtech.org/events/lti-project-group",
+          "s": "Meetings on the standard that connects learning tools to platforms are listed for Jan. 12, 19 and 26 at noon ET.",
+          "d": "JAN 12"
+        },
+        {
+          "t": "1EdTech London Summit 2027 and QTI Webinar",
+          "u": "https://www.1edtech.org/events",
+          "s": "The calendar lists the London summit on Jan. 19 and a webinar on lessons from QTI, the digital assessment standard, on Jan. 27.",
+          "d": "JAN 19 & 27",
+          "th": [
+            "next"
+          ]
+        },
+        {
+          "t": "Learning Impact Conference 2027",
+          "u": "https://www.1edtech.org/event/li/2027",
+          "s": "1EdTech's annual conference is in San Antonio, with a pre-conference day on Feb. 7.",
+          "d": "FEB 8–10",
+          "th": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdTech Week",
+      "dom": "edtechweek.com",
+      "icon": "ti-confetti",
+      "note": "Off-season; program pages listed.",
+      "arts": [
+        {
+          "t": "EdTech Week 2027",
+          "u": "https://www.edtechweek.com/",
+          "s": "The New York City gathering is listed for October 2027; exact dates have not been confirmed.",
+          "d": "OCT 2027"
+        },
+        {
+          "t": "Shark Tank",
+          "u": "https://www.edtechweek.com/sharktank",
+          "s": "Applications are open for the 2027 pitch competition, in which participating investors collectively pledge $250,000."
+        },
+        {
+          "t": "StartEd CEO Summit",
+          "u": "https://www.edtechweek.com/started-ceo-summit",
+          "s": "An invite-only gathering for CEOs of edtech companies with at least $10 million in annual revenue."
+        }
+      ]
+    },
+    {
+      "name": "Ed-Fi Impact Stories",
+      "dom": "ed-fi.org",
+      "icon": "ti-database",
+      "note": "No stories dated this week found; undated impact stories and a fall roadmap update listed.",
+      "arts": [
+        {
+          "t": "Keeping Students in School and Funding on Track",
+          "u": "https://www.ed-fi.org/resources/impact-stories/keeping-students-in-school-and-funding-on-track/",
+          "s": "South Carolina's attendance dashboards, now in all 81 districts, let educators see changes in real time and contact families before absences become a pattern.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "Snack-Pack: Turning School Transfers into Seamless Hand-Offs",
+          "u": "https://www.ed-fi.org/resources/impact-stories/michigan-student-transfers/",
+          "s": "Ed-Fi says more than 90% of transferring students in Michigan's Snack-Pack system get the help they need within 24 hours.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "Ed-Fi Technology Roadmap Update: Fall 2026",
+          "u": "https://docs.ed-fi.org/blog/2026/11/05/",
+          "s": "Ed-Fi expects to release ODS Admin API 2.5 and Admin App 4.2 in December or January, with support for managing vendor certification.",
+          "d": "NOV 5",
+          "th": [
+            "data"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdSurge",
+      "dom": "edsurge.com",
+      "icon": "ti-bolt",
+      "note": "No items dated Dec. 24–28 found; recent coverage and an August opinion essay listed.",
+      "arts": [
+        {
+          "t": "What’s Ahead for Education and Edtech in 2027",
+          "u": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+          "s": "Contributors expect buyers to demand proof of efficacy, safety and interoperability; one describes outcomes-based contracting cohorts under way in Arkansas and California.",
+          "d": "DEC 22",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
+          "u": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+          "s": "One contributor reads the two largest districts' pause on student-facing AI as a sign that leaders lack evidence for such decisions.",
+          "d": "DEC 23",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "High Schools Need a New Model for a New Economy",
+          "u": "https://www.edsurge.com/news/high-schools-need-a-new-model-for-a-new-economy",
+          "s": "Scott Laband argues for career-connected learning, pointing to Colorado's mix of college credit, industry credentials and work-based learning.",
+          "d": "AUG 3"
+        }
+      ]
+    },
+    {
+      "name": "THE Journal",
+      "dom": "thejournal.com",
+      "icon": "ti-device-laptop",
+      "note": "No items dated Dec. 18–28 found; notable 2026 coverage listed.",
+      "arts": [
+        {
+          "t": "CoSN: Cybersecurity and Data Privacy Remain Top AI Concerns in Education",
+          "u": "https://thejournal.com/articles/2026/05/27/cosn-cybersecurity-and-data-privacy-remain-top-ai-concerns-in-education.aspx",
+          "s": "In a survey of 607 CoSN members, about 88% reported AI support initiatives, 7% were readying identity or storage systems, and 75% were very concerned about AI-enabled attacks.",
+          "d": "MAY 27",
+          "th": [
+            "ready",
+            "secure"
+          ]
+        },
+        {
+          "t": "Education's AI Safety Blind Spot: Only 6% of Student-Facing Systems Are Tested",
+          "u": "https://thejournal.com/articles/2026/01/14/educations-ai-safety-blind-spot-only-6-of-student-facing-systems-are-tested.aspx",
+          "s": "A Kiteworks forecast found that only 6% of education organizations had red-teamed their AI, meaning tested it by simulating attacks.",
+          "d": "JAN 14",
+          "th": [
+            "ready",
+            "secure"
+          ]
+        },
+        {
+          "t": "New CSA Framework Puts Identity, Policy Enforcement, and Human Oversight at the Center of AI Agent Security",
+          "u": "https://thejournal.com/articles/2026/12/15/new-csa-framework-puts-identity-policy-enforcement-and-human-oversight-at-the-center.aspx",
+          "s": "The Cloud Security Alliance says high-impact actions by AI agents should wait for a verified human decision.",
+          "d": "DEC 15",
+          "th": [
+            "secure"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdTech Magazine",
+      "dom": "edtechmagazine.com",
+      "icon": "ti-book-2",
+      "note": "No items dated Dec. 23–28 found; December and earlier 2026 coverage listed.",
+      "arts": [
+        {
+          "t": "The College AI Problem Starts in High School",
+          "u": "https://edtechmagazine.com/k12/article/2026/12/college-ai-problem-starts-high-school",
+          "s": "Austin high school senior Ruhan Gupta argues for teaching students to use AI under a consistent schoolwide policy, with students given a seat in governance.",
+          "d": "DEC 1",
+          "lvl": "K-12",
+          "th": [
+            "voice"
+          ]
+        },
+        {
+          "t": "How AI Is Transforming the Role of the K–12 Device",
+          "u": "https://edtechmagazine.com/k12/article/2026/09/how-ai-transforming-role-k-12-device",
+          "s": "Advises districts to weigh on-device AI, security, privacy and battery life, and to decide which AI functions run locally or in the cloud.",
+          "d": "SEP 2026",
+          "lvl": "K-12",
+          "th": [
+            "ready"
+          ]
+        },
+        {
+          "t": "Higher Ed IT Leaders Must Balance AI Innovation With Secure Core Systems",
+          "u": "https://edtechmagazine.com/higher/article/2026/07/higher-ed-it-leaders-must-balance-ai-innovation-secure-core-systems",
+          "s": "Cites a ListEdTech report on 55 universities that ranks storage, identity management, ERP modernization and networks above AI as investment priorities.",
+          "d": "JUL 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "ready",
+            "secure"
+          ]
+        },
+        {
+          "t": "What SUNY’s AI Policy Means for Higher Ed IT Leaders",
+          "u": "https://edtechmagazine.com/higher/article/2026/06/suny-ai-policy-higher-ed-it-governance-perfcon",
+          "s": "SUNY's 64 campuses face a Dec. 31 deadline for new AI guidelines, with a possible two-month extension.",
+          "d": "DUE DEC 31",
+          "lvl": "Higher Ed",
+          "th": [
+            "next"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside Higher Ed",
+      "dom": "insidehighered.com",
+      "icon": "ti-building-bank",
+      "note": "No items dated Dec. 24–28 found; recent and notable 2026 coverage listed.",
+      "arts": [
+        {
+          "t": "Higher Ed’s AI Integration Overhyped, New Data Shows",
+          "u": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/09/30/higher-eds-ai-integration-overhyped-new-data",
+          "s": "Canvas maker Instructure studied integrations used by 19.5 million people and found the most popular AI tool ranked outside the top 100.",
+          "d": "SEP 30",
+          "th": [
+            "ready",
+            "proof"
+          ]
+        },
+        {
+          "t": "The “Nonexistent” Research on AI’s Benefits for Education",
+          "u": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/09/14/nonexistent-research-ais-benefits-education",
+          "s": "MIT's Justin Reich calls the evidence base for AI's learning benefits close to nonexistent, while another researcher says studies cannot keep up with tools that change every few months.",
+          "d": "SEP 14",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "2026: The Year of Sustained Disruption in Higher Ed",
+          "u": "https://www.insidehighered.com/news/workplace/staff-issues/2026/12/16/2026-year-sustained-disruption-higher-ed",
+          "s": "The year-end review includes a survey finding that 29% of college technology chiefs saw AI returns meet or exceed expectations.",
+          "d": "DEC 16",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
+          "u": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+          "s": "Editor Sara Custer's year-end column on research and teaching that impressed a professional skeptic, including capstone courses that support cancer nonprofits.",
+          "d": "DEC 17"
+        }
+      ]
+    },
+    {
+      "name": "ISTE",
+      "dom": "iste.org",
+      "icon": "ti-school",
+      "note": "No items dated this week found; upcoming deadlines and training listed.",
+      "arts": [
+        {
+          "t": "Transformational Leaders at ISTELive '27",
+          "u": "https://conference.iste.org/2027/leaders/",
+          "s": "Applications for ISTE's new leadership track for superintendents, principals and district leaders close Thursday.",
+          "d": "DUE DEC 31",
+          "th": [
+            "next"
+          ]
+        },
+        {
+          "t": "ISTE+ASCD Certification Cohorts",
+          "u": "https://iste.org/certification-cohorts",
+          "s": "An Instructional Leader cohort starts Jan. 6 and an Edtech Leader cohort starts Jan. 20.",
+          "d": "JAN 6 & 20",
+          "th": [
+            "next"
+          ]
+        },
+        {
+          "t": "Google AI Educator Series Training Events",
+          "u": "https://iste.ascd.org/google-ai-series-training-events",
+          "s": "Live webinars are listed for higher ed on Jan. 15 and for elementary educators on Jan. 29.",
+          "d": "JAN 15 & 29",
+          "th": [
+            "next"
+          ]
+        },
+        {
+          "t": "ISTELive 27",
+          "u": "https://conference.iste.org/2027/",
+          "s": "ISTE and ASCD's joint conference comes to Boston June 27–30, 2027.",
+          "d": "JUN 27–30"
+        }
+      ]
+    },
+    {
+      "name": "Brookings (Education Technology)",
+      "dom": "brookings.edu",
+      "icon": "ti-world",
+      "note": "No new publications found this week; 2026 research and commentary listed.",
+      "arts": [
+        {
+          "t": "Will AI in education succeed?",
+          "u": "https://www.brookings.edu/articles/will-ai-in-education-succeed/",
+          "s": "Drawing on two decades of edtech research, argues that results depend on supporting teachers instead of replacing them, on infrastructure and on rigorous measurement.",
+          "th": [
+            "ready",
+            "proof"
+          ]
+        },
+        {
+          "t": "Enhancing student agency through school AI councils",
+          "u": "https://www.brookings.edu/articles/enhancing-student-agency-through-school-ai-councils/",
+          "s": "Rebecca Winthrop urges schools to set up student councils that test AI products, review contracts and check assignments for AI weaknesses.",
+          "th": [
+            "voice"
+          ]
+        },
+        {
+          "t": "3 reasons why ‘going slow to go fast’ is the right approach for AI in schools",
+          "u": "https://www.brookings.edu/articles/3-reasons-why-going-slow-to-go-fast-is-the-right-approach-for-ai-in-schools/",
+          "s": "Winthrop argues that a slower rollout may be the quickest way to get AI right, citing parents' lost trust in technology companies.",
+          "d": "SEP 2026",
+          "th": [
+            "ready"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdTech Digest",
+      "dom": "edtechdigest.com",
+      "icon": "ti-article",
+      "note": "No items dated Dec. 24–28 found; recent and fall columns listed.",
+      "arts": [
+        {
+          "t": "Before Higher Ed Can Scale AI, It Needs the Right Foundation—and a Reason to Build Past It",
+          "u": "https://www.edtechdigest.com/2026/10/05/before-higher-ed-can-scale-ai-it-needs-the-right-foundation-and-a-reason-to-build-past-it/",
+          "s": "Fred Creugers says connecting enrollment, course and advising records is necessary for AI but not enough on its own.",
+          "d": "OCT 5",
+          "th": [
+            "ready",
+            "data"
+          ]
+        },
+        {
+          "t": "Why AI Readiness Is Higher Education’s Next Workforce Imperative",
+          "u": "https://www.edtechdigest.com/2026/11/04/why-ai-readiness-is-higher-educations-next-workforce-imperative/",
+          "s": "Hernan Londono argues that preparing students for AI-shaped jobs depends on faculty development, curriculum and industry partnerships.",
+          "d": "NOV 4",
+          "th": [
+            "ready"
+          ]
+        },
+        {
+          "t": "Everyone Wants to Be a District Partner. What Does It Actually Take to Be One?",
+          "u": "https://www.edtechdigest.com/2026/12/23/everyone-wants-to-be-a-district-partner-what-does-it-actually-take-to-be-one/",
+          "s": "District leaders say trust comes from conduct, such as keeping the same support person in place for years.",
+          "d": "DEC 23"
+        }
+      ]
+    }
+  ]
+}
