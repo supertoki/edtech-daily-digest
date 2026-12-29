@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-28T12:07:47Z",
+  "generatedAt": "2026-12-29T12:10:10Z",
   "daily": {
-    "date": "2026-12-28",
-    "topThemeKey": "ready",
-    "topThemeTitle": "Adoption Outruns Preparation",
-    "topThemeBody": "CoSN found about 88% of districts with AI support initiatives but only 7% preparing identity or storage systems for it.",
+    "date": "2026-12-29",
+    "topThemeKey": "capacity",
+    "topThemeTitle": "Stretching Capacity",
+    "topThemeBody": "E-Rate filings, outside IT help and shared attendance data all aim to do more with limited staff and money.",
     "themes": [
       {
-        "k": "ready",
-        "title": "Adoption Outruns Preparation",
-        "weight": 9
+        "k": "capacity",
+        "title": "Stretching Capacity",
+        "weight": 8
       },
       {
-        "k": "proof",
-        "title": "The Search for Evidence",
-        "weight": 6
-      },
-      {
-        "k": "next",
-        "title": "The January Runway",
-        "weight": 6
-      },
-      {
-        "k": "secure",
-        "title": "AI Raises the Security Stakes",
+        "k": "fraud",
+        "title": "AI-Assisted Attacks and Fraud",
         "weight": 4
       },
       {
-        "k": "data",
-        "title": "Shared Data, Earlier Help",
-        "weight": 4
+        "k": "switch",
+        "title": "Schools Get an Off Switch",
+        "weight": 3
       },
       {
-        "k": "voice",
-        "title": "Students in the Room",
+        "k": "hidden",
+        "title": "The AI Nobody Approved",
+        "weight": 3
+      },
+      {
+        "k": "kids",
+        "title": "Protecting the Youngest Users",
+        "weight": 3
+      },
+      {
+        "k": "accred",
+        "title": "Accreditation in Limbo",
         "weight": 2
       }
     ]
