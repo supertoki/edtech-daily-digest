@@ -1,0 +1,422 @@
+{
+  "date": "2026-12-30",
+  "dateLabel": "DECEMBER 30, 2026",
+  "headline": "Fewer Students, Harder Choices",
+  "thesis": "Enrollment is falling at schools and colleges alike. <b>Technology that cannot show it helps students will be the easiest thing to cut</b>.",
+  "summary": "Our 11 sources turned up nothing dated Dec. 29 or 30, so today's digest looks at a pressure running through 2026's coverage: <b>fewer students and tighter budgets</b>. About <b>40 states are projected to lose K-12 enrollment between 2022 and 2031</b>, and a TIAA Institute report says colleges had room for about 8.5 million more full-time students than they enrolled in 2023. The advice to technology leaders is consistent: audit what you own, pay only for what gets used and ask vendors for proof. Parents want proof too. In one survey, <b>81% would bar public schools from buying technology not proven safe and effective</b>.",
+  "footnote": "Compiled from 11 curated edtech sources · DECEMBER 30, 2026 · Direct site fetches were blocked in this run, so items were gathered via web search summaries; no items dated Dec. 29–30 were found, so nothing is marked NEW and several items are from earlier in 2026.",
+  "themes": [
+    {
+      "k": "shrink",
+      "icon": "ti-trending-down",
+      "title": "Planning for Fewer Students",
+      "body": "K-12 enrollment is projected to fall 5% nationally by 2031, and a report on colleges calls <b>mergers and closures the most likely path forward</b>."
+    },
+    {
+      "k": "audit",
+      "icon": "ti-clipboard-check",
+      "title": "Audit Before You Cut",
+      "body": "Two K-12 guides give similar advice: <b>tie each tool to student outcomes</b> and stop paying for what goes unused."
+    },
+    {
+      "k": "proof",
+      "icon": "ti-certificate",
+      "title": "Proof Before Purchase",
+      "body": "Parents, education groups and researchers are asking for <b>evidence that a product helps students learn</b>."
+    },
+    {
+      "k": "creep",
+      "icon": "ti-eye-search",
+      "title": "Approved Once, Changed Later",
+      "body": "Vendors are adding AI to tools districts already vetted, sometimes with <b>data access the first review never covered</b>."
+    },
+    {
+      "k": "pause",
+      "icon": "ti-player-pause",
+      "title": "Pausing Student AI",
+      "body": "New York City and Los Angeles limited student use of generative AI this school year, but <b>blocked tools remain a phone away</b>."
+    },
+    {
+      "k": "data",
+      "icon": "ti-database",
+      "title": "Shared Data, Less Busywork",
+      "body": "States using common data standards report <b>faster processing and less manual cleanup</b>."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Education Technology Insights",
+      "dom": "educationtechnologyinsights.com",
+      "icon": "ti-news",
+      "note": "No news from this week confirmed; evergreen features listed.",
+      "arts": [
+        {
+          "t": "Transforming Curriculum Markets: The Role of Evidence and Accountability",
+          "u": "https://www.educationtechnologyinsights.com/news/transforming-curriculum-markets-the-role-of-evidence-and-accountability-nid-3692.html",
+          "s": "Argues that credible, transparent results now matter more to curriculum buyers than long feature lists.",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "The Growing Strategic Role of K-12 Solutions in Education Modernization",
+          "u": "https://www.educationtechnologyinsights.com/news/the-growing-strategic-role-of-k-12-solutions-in-education-modernization--nid-3798.html",
+          "s": "Says districts want technology spending to produce measurable academic or operational gains.",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "Shaping Responsible K-12 EdTech Through Ethical Principles",
+          "u": "https://www.educationtechnologyinsights.com/news/shaping-responsible-k-12-edtech-through-ethical-principles-nid-3433.html",
+          "s": "An overview of ethical principles for K-12 technology."
+        }
+      ]
+    },
+    {
+      "name": "1EdTech Events",
+      "dom": "1edtech.org",
+      "icon": "ti-calendar-event",
+      "note": "No new announcements found; upcoming events listed.",
+      "arts": [
+        {
+          "t": "LTI Project Group",
+          "u": "https://www.1edtech.org/events/lti-project-group",
+          "s": "The group behind the tool-integration standard has Tuesday meetings listed for January 12, 19 and 26 at noon ET.",
+          "d": "JAN 12"
+        },
+        {
+          "t": "1EdTech London Summit 2027 and QTI Webinar",
+          "u": "https://www.1edtech.org/events",
+          "s": "The calendar lists the London summit on Jan. 19 and a webinar on the QTI digital assessment standard on Jan. 27; confirm the summit date, as the page also shows Jan. 28.",
+          "d": "JAN 19 & 27"
+        },
+        {
+          "t": "Learning Impact Conference 2027",
+          "u": "https://www.1edtech.org/event/li/2027",
+          "s": "The San Antonio conference meets jointly with the Digital Credentials Summit for the first time.",
+          "d": "FEB 8–10"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Week",
+      "dom": "edtechweek.com",
+      "icon": "ti-confetti",
+      "note": "Off-season; program pages listed.",
+      "arts": [
+        {
+          "t": "EdTech Week 2027",
+          "u": "https://www.edtechweek.com/",
+          "s": "Listed for October 2027 in New York City; exact dates have not been confirmed.",
+          "d": "OCT 2027"
+        },
+        {
+          "t": "GHP Emerging Awards",
+          "u": "https://www.edtechweek.com/ghp-emerging",
+          "s": "Finalists will be notified by Sept. 30, 2027, and will pitch on the EdTech Week stage."
+        }
+      ]
+    },
+    {
+      "name": "Ed-Fi Impact Stories",
+      "dom": "ed-fi.org",
+      "icon": "ti-database",
+      "note": "No stories dated this week found; earlier stories listed, with results reported by Ed-Fi.",
+      "arts": [
+        {
+          "t": "Big Ideas, Real Progress: Five Takeaways from Summit 2026",
+          "u": "https://www.ed-fi.org/resources/ideas-and-innovation/big-ideas-real-progress-five-takeaways-from-summit-2026/",
+          "s": "Tennessee and Pearson processed three million student records for state testing in August, five weeks sooner than before and without custom code.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "Nebraska Gives Districts Time Back to Support Students",
+          "u": "https://www.ed-fi.org/resources/case-studies/nebraska-gives-districts-time-back-to-support-students/",
+          "s": "A shared data standard cut the time districts spend on compliance reporting.",
+          "th": [
+            "data"
+          ]
+        },
+        {
+          "t": "How Indiana Uses Attendance Data to Help Schools Act Sooner",
+          "u": "https://www.ed-fi.org/resources/impact-stories/how-indiana-uses-attendance-data-to-help-schools-act-sooner/",
+          "s": "Chronic absenteeism has fallen from a post-pandemic peak of 21.1% to 17.8% as schools gained a shared view of attendance.",
+          "th": [
+            "data"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdSurge",
+      "dom": "edsurge.com",
+      "icon": "ti-bolt",
+      "note": "No items dated Dec. 24–30 found; recent and fall coverage listed.",
+      "arts": [
+        {
+          "t": "New York and Los Angeles Ban Student-Facing AI (For Now). Should Other Schools Follow?",
+          "u": "https://www.edsurge.com/news/new-york-and-los-angeles-ban-student-facing-ai-for-now-should-other-schools-follow",
+          "s": "New York's one-year moratorium covers elementary and middle schools; Los Angeles restricted generative AI on student devices in every grade.",
+          "d": "SEP 2026",
+          "th": [
+            "pause"
+          ]
+        },
+        {
+          "t": "Survey: Most Parents Want Students to Use AI in School — With Strong Safeguards",
+          "u": "https://www.edsurge.com/news/survey-most-parents-want-students-to-use-ai-in-school-with-strong-safeguards",
+          "s": "In a National Parents Union poll of 1,528 parents, 77% wanted schools to teach effective AI use, while 71% backed banning chatbots during the school day.",
+          "d": "FALL 2026",
+          "th": [
+            "pause",
+            "proof"
+          ]
+        },
+        {
+          "t": "Pause AI in Schools. But Not Before You Do This First.",
+          "u": "https://www.edsurge.com/news/pause-ai-in-schools-but-not-before-you-do-this-first",
+          "s": "A Common Sense Media commentary urges teaching AI skills before any pause, noting that 59% of teens whose school banned a tool used it anyway on a personal device.",
+          "th": [
+            "pause"
+          ]
+        },
+        {
+          "t": "What’s Ahead for Education and Edtech in 2027",
+          "u": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+          "s": "Looks back on a year of school AI bans and regulatory scrutiny, and on growing calls to show that AI helps students learn.",
+          "d": "DEC 22",
+          "th": [
+            "proof",
+            "pause"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THE Journal",
+      "dom": "thejournal.com",
+      "icon": "ti-device-laptop",
+      "note": "No items dated Dec. 18–30 found; recent coverage listed.",
+      "arts": [
+        {
+          "t": "3 Ways to Make the Most of K-12 Tech Investments Amid Declining Enrollment",
+          "u": "https://thejournal.com/articles/2026/12/09/3-ways-to-make-the-most-of-k-12-tech-investments-amid-declining-enrollment.aspx",
+          "s": "Recommends starting with a facility master plan, auditing each tool's effect on learning and upkeep cost, and training teachers.",
+          "d": "DEC 9",
+          "th": [
+            "shrink",
+            "audit"
+          ]
+        },
+        {
+          "t": "K–12 Technology Leaders Are Doing Too Much: 3 Ways to Reclaim Strategic Focus",
+          "u": "https://thejournal.com/articles/2026/08/12/k12-technology-leaders-are-doing-too-much-3-ways-to-reclaim-strategic-focus.aspx",
+          "s": "Offers three ways for overextended district technology leaders to return to strategic work.",
+          "d": "AUG 12",
+          "th": [
+            "audit"
+          ]
+        },
+        {
+          "t": "Call for Opinions: 2027 Predictions for Education IT",
+          "u": "https://thejournal.com/articles/2026/12/01/call-for-opinions-2027-predictions-for-education-it.aspx",
+          "s": "A short reader survey covers cybersecurity, AI, data governance and other edtech developments.",
+          "d": "DEC 1"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Magazine",
+      "dom": "edtechmagazine.com",
+      "icon": "ti-book-2",
+      "note": "No items dated Dec. 24–30 found; 2026 coverage listed.",
+      "arts": [
+        {
+          "t": "Manage AI Feature Creep in Ed Tech",
+          "u": "https://edtechmagazine.com/k12/article/2026/11/how-manage-ai-feature-creep-k-12-ed-tech",
+          "s": "Advises districts to keep an inventory of AI-enabled tools, require advance notice of new AI features and name one official who can pause a rollout.",
+          "d": "NOV 2026",
+          "lvl": "K-12",
+          "th": [
+            "creep",
+            "audit"
+          ]
+        },
+        {
+          "t": "5 Ways K–12 IT Leaders Can Prepare for Enrollment Declines",
+          "u": "https://edtechmagazine.com/k12/article/2026/05/5-ways-k-12-it-leaders-can-prepare-enrollment-declines",
+          "s": "Suggests renegotiating contracts so districts pay only for tools in use, citing federal projections of a 5% national enrollment drop.",
+          "d": "MAY 2026",
+          "lvl": "K-12",
+          "th": [
+            "shrink",
+            "audit"
+          ]
+        },
+        {
+          "t": "Reduced Federal Research Funding, University Budget Cuts Hit Higher Ed IT",
+          "u": "https://edtechmagazine.com/higher/article/2026/08/higher-ed-it-budgets-face-dual-threat-federal-research-cuts-and-state-funding-pressure-perfcon",
+          "s": "Campus IT faces pressure from both federal research cuts and state budgets, though it accounts for only about 5% of a university's total budget.",
+          "d": "AUG 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "shrink"
+          ]
+        },
+        {
+          "t": "2027 EDUCAUSE Top 10 Spotlights an Age of Change",
+          "u": "https://edtechmagazine.com/higher/article/2026/10/2027-educause-top-10-spotlights-age-change",
+          "s": "AI ranks first on the list, which also covers enrollment shifts, cybersecurity and data governance.",
+          "d": "OCT 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "shrink"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside Higher Ed",
+      "dom": "insidehighered.com",
+      "icon": "ti-building-bank",
+      "note": "No items dated Dec. 29–30 found; December coverage listed.",
+      "arts": [
+        {
+          "t": "Report Urges Colleges to Face Facts About Excess Capacity",
+          "u": "https://www.insidehighered.com/news/business/financial-health/2026/12/01/report-urges-colleges-face-facts-about-excess-capacity",
+          "s": "The TIAA Institute puts 2023 excess capacity at about 8.5 million full-time-equivalent students and says mergers and closures should not be seen as worst cases.",
+          "d": "DEC 1",
+          "th": [
+            "shrink"
+          ]
+        },
+        {
+          "t": "In 2027, ED Plans Changes to Merger Regs, Other Topics",
+          "u": "https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
+          "s": "The Education Department wants simpler rules for college mergers; an advisory panel is due to meet in February and March.",
+          "d": "DEC 15",
+          "th": [
+            "shrink"
+          ]
+        },
+        {
+          "t": "Late Fall Brings Cuts and Buyouts",
+          "u": "https://www.insidehighered.com/news/business/cost-cutting/2026/12/03/late-fall-brings-cuts-and-buyouts",
+          "s": "Colleges announced layoffs, buyouts and outsourced campus services in November.",
+          "d": "DEC 3",
+          "th": [
+            "shrink"
+          ]
+        },
+        {
+          "t": "ED Restores Law School Accreditor’s Recognition—for Now",
+          "u": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+          "s": "The latest dated item we found: the ABA's law school council is back on the federal list while it appeals.",
+          "d": "DEC 28"
+        }
+      ]
+    },
+    {
+      "name": "ISTE",
+      "dom": "iste.org",
+      "icon": "ti-school",
+      "note": "No items dated this week found; a deadline, resources and events listed.",
+      "arts": [
+        {
+          "t": "Transformational Leaders at ISTELive '27",
+          "u": "https://conference.iste.org/2027/leaders/",
+          "s": "Applications for the new leadership track for superintendents, principals and district leaders close tomorrow.",
+          "d": "DUE DEC 31"
+        },
+        {
+          "t": "Five Quality Indicators for Edtech and AI Products",
+          "u": "https://iste.org/news/coalition-of-leading-education-organizations-introduces-five-quality-indicators-for-edtech-and-ai-products",
+          "s": "Seven organizations agreed on what to look for: safe, evidence-based, inclusive, usable and interoperable.",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "From Screentime to Learning Time: Edtech Evidence",
+          "u": "https://iste.org/screentime-to-screenvalue",
+          "s": "A guide to the research, which finds that edtech helps when it is well designed, well implemented and tied to clear learning goals.",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "ISTELive 27",
+          "u": "https://conference.iste.org/2027/",
+          "s": "ISTE and ASCD's joint conference comes to Boston June 27–30, 2027.",
+          "d": "JUN 27–30"
+        }
+      ]
+    },
+    {
+      "name": "Brookings (Education Technology)",
+      "dom": "brookings.edu",
+      "icon": "ti-world",
+      "note": "No new publications found this week; 2026 research listed.",
+      "arts": [
+        {
+          "t": "Redesigning California’s education systems for an AI world",
+          "u": "https://www.brookings.edu/articles/redesigning-californias-education-systems-for-an-ai-world-4-moves-to-prepare-young-people-for-an-uncertain-future/",
+          "s": "Recommends tying AI grants to local plans for improving teaching, not to standalone technology purchases.",
+          "d": "NOV 2026",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "A new direction for students in an AI world: Prosper, prepare, protect",
+          "u": "https://www.brookings.edu/articles/a-new-direction-for-students-in-an-ai-world-prosper-prepare-protect/",
+          "s": "A global task force concluded that generative AI's risks to children's education currently outweigh its benefits.",
+          "d": "JAN 2026",
+          "th": [
+            "pause"
+          ]
+        },
+        {
+          "t": "Making AI work for schools",
+          "u": "https://www.brookings.edu/articles/making-ai-work-for-schools/",
+          "s": "Commentary on what schools need for AI to support learning."
+        }
+      ]
+    },
+    {
+      "name": "EdTech Digest",
+      "dom": "edtechdigest.com",
+      "icon": "ti-article",
+      "note": "No items dated Dec. 24–30 found; December columns listed.",
+      "arts": [
+        {
+          "t": "Everyone Wants to Be a District Partner. What Does It Actually Take to Be One?",
+          "u": "https://www.edtechdigest.com/2026/12/23/everyone-wants-to-be-a-district-partner-what-does-it-actually-take-to-be-one/",
+          "s": "District leaders describe how vendors earn trust, including by saying “not yet” and staying through a rocky rollout.",
+          "d": "DEC 23",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "The Success of New Campus Technology Projects Depends on People, Not Software",
+          "u": "https://www.edtechdigest.com/2026/12/02/the-success-of-new-campus-technology-projects-depends-on-people-not-software/",
+          "s": "A guest column on the human side of campus technology projects.",
+          "d": "DEC 2"
+        },
+        {
+          "t": "In 2027, Technology Will Make K–12 Attendance Teams Bigger",
+          "u": "https://www.edtechdigest.com/2026/12/10/in-2027-technology-will-make-k-12-attendance-teams-bigger/",
+          "s": "Argues that a shared referral process, common case record and clear data agreement deliver much of the value even without AI.",
+          "d": "DEC 10",
+          "th": [
+            "data"
+          ]
+        }
+      ]
+    }
+  ]
+}

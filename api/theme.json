@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-29T12:10:10Z",
+  "generatedAt": "2026-12-30T12:09:38Z",
   "daily": {
-    "date": "2026-12-29",
-    "topThemeKey": "capacity",
-    "topThemeTitle": "Stretching Capacity",
-    "topThemeBody": "E-Rate filings, outside IT help and shared attendance data all aim to do more with limited staff and money.",
+    "date": "2026-12-30",
+    "topThemeKey": "proof",
+    "topThemeTitle": "Proof Before Purchase",
+    "topThemeBody": "Parents, education groups and researchers are asking for evidence that a product helps students learn.",
     "themes": [
       {
-        "k": "capacity",
-        "title": "Stretching Capacity",
+        "k": "proof",
+        "title": "Proof Before Purchase",
         "weight": 8
       },
       {
-        "k": "fraud",
-        "title": "AI-Assisted Attacks and Fraud",
+        "k": "shrink",
+        "title": "Planning for Fewer Students",
+        "weight": 7
+      },
+      {
+        "k": "pause",
+        "title": "Pausing Student AI",
+        "weight": 5
+      },
+      {
+        "k": "audit",
+        "title": "Audit Before You Cut",
         "weight": 4
       },
       {
-        "k": "switch",
-        "title": "Schools Get an Off Switch",
-        "weight": 3
+        "k": "data",
+        "title": "Shared Data, Less Busywork",
+        "weight": 4
       },
       {
-        "k": "hidden",
-        "title": "The AI Nobody Approved",
-        "weight": 3
-      },
-      {
-        "k": "kids",
-        "title": "Protecting the Youngest Users",
-        "weight": 3
-      },
-      {
-        "k": "accred",
-        "title": "Accreditation in Limbo",
-        "weight": 2
+        "k": "creep",
+        "title": "Approved Once, Changed Later",
+        "weight": 1
       }
     ]
   },
