@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-30T12:09:38Z",
+  "generatedAt": "2026-12-31T12:07:31Z",
   "daily": {
-    "date": "2026-12-30",
-    "topThemeKey": "proof",
-    "topThemeTitle": "Proof Before Purchase",
-    "topThemeBody": "Parents, education groups and researchers are asking for evidence that a product helps students learn.",
+    "date": "2026-12-31",
+    "topThemeKey": "human",
+    "topThemeTitle": "People Still Matter Most",
+    "topThemeBody": "Asked for 2026's bright spots, educators pointed to teachers and human connection, even in a year dominated by AI.",
     "themes": [
       {
-        "k": "proof",
-        "title": "Proof Before Purchase",
-        "weight": 8
+        "k": "human",
+        "title": "People Still Matter Most",
+        "weight": 6
       },
       {
-        "k": "shrink",
-        "title": "Planning for Fewer Students",
-        "weight": 7
-      },
-      {
-        "k": "pause",
-        "title": "Pausing Student AI",
+        "k": "control",
+        "title": "Schools Get the Off Switch",
         "weight": 5
       },
       {
-        "k": "audit",
-        "title": "Audit Before You Cut",
+        "k": "outcomes",
+        "title": "Better Data on Outcomes",
+        "weight": 5
+      },
+      {
+        "k": "payoff",
+        "title": "AI's Unproven Payoff",
         "weight": 4
       },
       {
-        "k": "data",
-        "title": "Shared Data, Less Busywork",
-        "weight": 4
+        "k": "training",
+        "title": "Training Lags the Tools",
+        "weight": 3
       },
       {
-        "k": "creep",
-        "title": "Approved Once, Changed Later",
-        "weight": 1
+        "k": "security",
+        "title": "AI-Powered Attacks",
+        "weight": 3
       }
     ]
   },
