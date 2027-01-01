@@ -1,0 +1,424 @@
+{
+  "date": "2027-01-01",
+  "dateLabel": "JANUARY 1, 2027",
+  "headline": "2027: The Deadlines Arrive",
+  "thesis": "A federal scholarship tax credit starts today, and <b>digital accessibility rules reach larger public schools and colleges on April 26</b>. New accreditation rules follow in July.",
+  "summary": "Our 11 sources turned up nothing dated Dec. 31 or Jan. 1, so this New Year's edition looks at what 2027 has on the calendar. The <b>federal tax credit for scholarship donations begins today</b>, which is also the deadline for states to opt in for 2027. <b>Larger public schools and colleges have until April 26</b> to meet federal digital accessibility standards, and new accreditation rules take effect July 1. Forecasts for the year include more contracts that tie vendor pay to results, and more AI-related cyberattacks on school districts.",
+  "footnote": "Compiled from 11 curated edtech sources · JANUARY 1, 2027 · Direct site fetches were blocked in this run, so items were gathered via web search summaries; no items dated Dec. 31 or Jan. 1 were found, so nothing is marked NEW and some items appeared in previous digests. Confirm deadlines with the issuing agency.",
+  "themes": [
+    {
+      "k": "access",
+      "icon": "ti-accessible",
+      "title": "Accessibility Deadline Nears",
+      "body": "Public entities serving 50,000 or more people must meet the federal web accessibility standard by <b>April 26, 2027</b>; smaller ones have until 2028."
+    },
+    {
+      "k": "choice",
+      "icon": "ti-receipt-tax",
+      "title": "Scholarship Tax Credit Begins",
+      "body": "Taxpayers in participating states can claim a credit of <b>up to $1,700</b> for scholarship donations. As of October, Brookings counted about 31 states planning to join."
+    },
+    {
+      "k": "rules",
+      "icon": "ti-gavel",
+      "title": "New Rules for Colleges",
+      "body": "From <b>July 1</b>, accreditors must make sure colleges explain in writing every transfer credit they deny."
+    },
+    {
+      "k": "proof",
+      "icon": "ti-target-arrow",
+      "title": "Paying for Results",
+      "body": "One edtech CEO says about 100 districts and states tied vendor contracts to outcomes in the last year, and <b>predicts ten times as many in 2027</b>."
+    },
+    {
+      "k": "aigov",
+      "icon": "ti-robot",
+      "title": "Governing AI, Not Debating It",
+      "body": "Campuses have moved from <b>whether to adopt AI to how to manage it</b>, while a Brookings scholar expects more AI-related attacks on school districts."
+    },
+    {
+      "k": "support",
+      "icon": "ti-users",
+      "title": "Student Support Gaps",
+      "body": "<b>75% of student success leaders</b> say their college offers emergency aid, but only 35% say students know about it and regularly use it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Education Technology Insights",
+      "dom": "educationtechnologyinsights.com",
+      "icon": "ti-news",
+      "note": "No dated news found; evergreen features listed.",
+      "arts": [
+        {
+          "t": "The New Foundation of K-12 Education",
+          "u": "https://www.educationtechnologyinsights.com/news/the-new-foundation-of-k12-education-nid-3842.html",
+          "s": "An evergreen overview of the systems and services behind K-12 schools."
+        },
+        {
+          "t": "Innovations Driving Change in School Management Systems",
+          "u": "https://www.educationtechnologyinsights.com/news/innovations-driving-change-in-school-management-systems-nid-3077.html",
+          "s": "An evergreen look at how school management software is changing."
+        },
+        {
+          "t": "The Future of Education: AI as a Growth Catalyst",
+          "u": "https://www.educationtechnologyinsights.com/news/the-future-of-education-ai-as-a-growth-catalyst-nid-2850.html",
+          "s": "An evergreen feature on AI's role in education."
+        }
+      ]
+    },
+    {
+      "name": "1EdTech Events",
+      "dom": "1edtech.org",
+      "icon": "ti-calendar-event",
+      "note": "No new announcements found; upcoming events listed.",
+      "arts": [
+        {
+          "t": "Learning Impact Awards 2027",
+          "u": "https://www.1edtech.org/li/awards",
+          "s": "Peer voting opens Jan. 11, with finalist presentations the week of Jan. 18.",
+          "d": "JAN 11–25"
+        },
+        {
+          "t": "Events and Meetings Calendar",
+          "u": "https://www.1edtech.org/events",
+          "s": "Lists a Jan. 27 webinar on the QTI digital assessment standard and a January London summit; the page shows both Jan. 19 and Jan. 28 for the summit, so confirm before booking.",
+          "d": "JAN 2027"
+        },
+        {
+          "t": "Learning Impact Conference 2027",
+          "u": "https://www.1edtech.org/event/li/2027",
+          "s": "The San Antonio conference meets jointly with the Digital Credentials Summit for the first time.",
+          "d": "FEB 8–10"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Week",
+      "dom": "edtechweek.com",
+      "icon": "ti-confetti",
+      "note": "Off-season; 2027 program pages listed.",
+      "arts": [
+        {
+          "t": "EdTech Week 2027",
+          "u": "https://www.edtechweek.com/",
+          "s": "Listed for October 2027 in New York City; exact dates have not been confirmed.",
+          "d": "OCT 2027"
+        },
+        {
+          "t": "GHP Emerging Awards",
+          "u": "https://www.edtechweek.com/ghp-emerging",
+          "s": "Applications for the 2027 awards close Aug. 1, and finalists will be notified by Sept. 30.",
+          "d": "DUE AUG 1"
+        }
+      ]
+    },
+    {
+      "name": "Ed-Fi Impact Stories",
+      "dom": "ed-fi.org",
+      "icon": "ti-database",
+      "note": "No new stories found; earlier items listed, with results reported by Ed-Fi.",
+      "arts": [
+        {
+          "t": "Ed-Fi Technology Roadmap Update: Fall 2026",
+          "u": "https://docs.ed-fi.org/blog/2026/11/05/",
+          "s": "Ed-Fi aims to release Data Standard 6.2 in the first quarter of 2027, in time for the 2027–28 school year.",
+          "d": "NOV 5"
+        },
+        {
+          "t": "Real-Time Data, Real College and Career Results",
+          "u": "https://www.ed-fi.org/resources/impact-stories/real-time-data-real-college-and-career-results/",
+          "s": "Describes how Lake Worth ISD in Texas used a college and career readiness data tool to raise its state accountability rating.",
+          "th": [
+            "support"
+          ]
+        },
+        {
+          "t": "How Indiana Uses Attendance Data to Help Schools Act Sooner",
+          "u": "https://www.ed-fi.org/resources/impact-stories/how-indiana-uses-attendance-data-to-help-schools-act-sooner/",
+          "s": "Indiana's Attendance Insights tool gives educators a weekly view of attendance patterns.",
+          "th": [
+            "support"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdSurge",
+      "dom": "edsurge.com",
+      "icon": "ti-bolt",
+      "note": "No items dated Dec. 24–Jan. 1 found; earlier coverage listed.",
+      "arts": [
+        {
+          "t": "What’s Ahead for Education and Edtech in 2027",
+          "u": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+          "s": "Contributors expect buyers to demand proof that tools work; data-breach liability and AI transparency remain sticking points in outcomes-based contracts.",
+          "d": "DEC 22",
+          "th": [
+            "proof",
+            "aigov"
+          ]
+        },
+        {
+          "t": "Study: Edtech Is Rushing AI Integration Before Proving It Works",
+          "u": "https://www.edsurge.com/news/study-edtech-is-rushing-ai-integration-before-proving-it-works",
+          "s": "An EdReports brief found that only one of 10 vendors had third-party evidence that its AI features improved learning.",
+          "d": "SEP 2026",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "The Digital Accessibility Deadline Is Here. Schools Aren’t Ready.",
+          "u": "https://www.edsurge.com/news/2026-04-16-the-digital-accessibility-deadline-is-here-schools-aren-t-ready",
+          "s": "Published days before the deadline was pushed back a year, it reported that few schools were prepared.",
+          "d": "APR 16",
+          "th": [
+            "access"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THE Journal",
+      "dom": "thejournal.com",
+      "icon": "ti-device-laptop",
+      "note": "No items dated Dec. 18–Jan. 1 found; upcoming events and earlier coverage listed.",
+      "arts": [
+        {
+          "t": "Digital Accessibility: What Every District Needs to Know Before the Title II Deadline",
+          "u": "https://thejournal.com/webcasts/2027/01/siteimprove-what-every-district-needs-to-know-before-titleii-deadline.aspx",
+          "s": "A vendor-sponsored webinar at 2 p.m. ET on what the rule requires of districts and what to fix first.",
+          "d": "JAN 13",
+          "th": [
+            "access"
+          ]
+        },
+        {
+          "t": "What Is the Education Freedom Tax Credit and How Will It Work?",
+          "u": "https://thejournal.com/articles/2026/09/24/what-is-the-education-freedom-tax-credit-and-how-will-it-work.aspx",
+          "s": "Students qualify if they live in a participating state and their household income is no more than 300% of the area median.",
+          "d": "SEP 24",
+          "th": [
+            "choice"
+          ]
+        },
+        {
+          "t": "Deadline Extended for ADA Title II Compliance",
+          "u": "https://thejournal.com/articles/2026/04/27/deadline-extended-for-ada-title-ii-compliance.aspx",
+          "s": "Covers the Justice Department's one-year extension of the accessibility deadlines.",
+          "d": "APR 27",
+          "th": [
+            "access"
+          ]
+        },
+        {
+          "t": "Future of Education Technology Conference (FETC)",
+          "u": "https://thejournal.com/calendar/2027/01/fetc.aspx",
+          "s": "The annual conference returns to Orlando.",
+          "d": "JAN 26–29"
+        }
+      ]
+    },
+    {
+      "name": "EdTech Magazine",
+      "dom": "edtechmagazine.com",
+      "icon": "ti-book-2",
+      "note": "No items dated this week found; recent and earlier coverage listed.",
+      "arts": [
+        {
+          "t": "E-Rate Program Review: Next Steps for 2027",
+          "u": "https://edtechmagazine.com/k12/article/2026/12/fcc-e-rate-program-review-what-happened-and-what-schools-should-do-next",
+          "s": "The FCC has not said whether it will act on its review, and schools are advised to open bidding for 2027 funding now.",
+          "d": "DEC 22",
+          "lvl": "K-12"
+        },
+        {
+          "t": "5 Things K–12 Districts Should Know About ADA Title II Compliance",
+          "u": "https://edtechmagazine.com/k12/article/2026/04/5-things-k-12-districts-should-know-about-ada-title-ii-compliance",
+          "s": "A primer on how the accessibility rule applies to school districts.",
+          "d": "APR 2026",
+          "lvl": "K-12",
+          "th": [
+            "access"
+          ]
+        },
+        {
+          "t": "4 Ways AI Shaped Higher Ed IT This Year",
+          "u": "https://edtechmagazine.com/higher/article/2026/12/4-ways-ai-shaped-higher-ed-it-year",
+          "s": "The year's themes were governance, building on existing technology, student-facing AI and infrastructure.",
+          "d": "DEC 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "aigov"
+          ]
+        },
+        {
+          "t": "What the ADA Title II Digital Accessibility Deadline Means for University IT Procurement",
+          "u": "https://edtechmagazine.com/higher/article/2026/07/what-ada-title-ii-digital-accessibility-deadline-means-university-it-procurement",
+          "s": "Looks at how the accessibility deadline affects what universities buy.",
+          "d": "JUL 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "access"
+          ]
+        },
+        {
+          "t": "2027 EDUCAUSE Top 10 Spotlights an Age of Change",
+          "u": "https://edtechmagazine.com/higher/article/2026/10/2027-educause-top-10-spotlights-age-change",
+          "s": "AI ranks first on the list, with a focus on where it adds real value.",
+          "d": "OCT 2026",
+          "lvl": "Higher Ed",
+          "th": [
+            "aigov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside Higher Ed",
+      "dom": "insidehighered.com",
+      "icon": "ti-building-bank",
+      "note": "No items dated Dec. 29–Jan. 1 found; earlier coverage listed.",
+      "arts": [
+        {
+          "t": "Trump’s Accreditation Overhaul Finalized",
+          "u": "https://www.insidehighered.com/news/quick-takes/2026/10/30/trumps-accreditation-overhaul-finalized",
+          "s": "The Education Department finished the rule without substantial changes after receiving more than 7,000 comments.",
+          "d": "OCT 30",
+          "th": [
+            "rules"
+          ]
+        },
+        {
+          "t": "Colleges Prepare for Credit Transfer Regulations",
+          "u": "https://www.insidehighered.com/news/government/2026/11/02/colleges-prepare-credit-transfer-regulations",
+          "s": "Students must get transfer decisions before making a nonrefundable financial commitment, and a chance to appeal.",
+          "d": "NOV 2",
+          "th": [
+            "rules"
+          ]
+        },
+        {
+          "t": "The Student Success Outlook for 2027",
+          "u": "https://www.insidehighered.com/news/student-success/college-experience/2026/12/15/student-success-outlook-2027",
+          "s": "Draws on the publication's survey of 271 student success leaders, 72% of whom named financial strain as a top barrier to staying enrolled.",
+          "d": "DEC 15",
+          "th": [
+            "support"
+          ]
+        },
+        {
+          "t": "3 Higher Ed Marketing Predictions for 2027",
+          "u": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/16/3-higher-ed-marketing-predictions-2027",
+          "s": "Expects AI agents to change how colleges reach applicants, and notes that OpenAI opened its College Planner to eligible U.S. users on Dec. 1.",
+          "d": "DEC 16",
+          "th": [
+            "aigov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ISTE",
+      "dom": "iste.org",
+      "icon": "ti-school",
+      "note": "No items dated this week found; upcoming events and deadlines listed.",
+      "arts": [
+        {
+          "t": "Expert Webinars",
+          "u": "https://iste.org/expert-webinars",
+          "s": "January's member sessions cover student empowerment (Jan. 7), classroom belonging (Jan. 12) and self-advocacy (Jan. 19).",
+          "d": "JAN 7, 12, 19",
+          "th": [
+            "support"
+          ]
+        },
+        {
+          "t": "Professional Credentials",
+          "u": "https://iste.org/professional-credentials",
+          "s": "Lists the ISTE+ASCD certification programs; an Edtech Leader cohort is scheduled to start Jan. 20.",
+          "d": "JAN 20"
+        },
+        {
+          "t": "ISTE+ASCD Awards",
+          "u": "https://iste.org/awards",
+          "s": "Nominations close Jan. 31.",
+          "d": "DUE JAN 31"
+        },
+        {
+          "t": "ISTELive 27",
+          "u": "https://conference.iste.org/2027/",
+          "s": "ISTE and ASCD's joint conference comes to Boston.",
+          "d": "JUN 27–30"
+        }
+      ]
+    },
+    {
+      "name": "Brookings (Education Technology)",
+      "dom": "brookings.edu",
+      "icon": "ti-world",
+      "note": "No items dated this week found; recent policy commentary listed.",
+      "arts": [
+        {
+          "t": "Brown Center scholars look ahead to education policy in 2027",
+          "u": "https://www.brookings.edu/articles/brown-center-scholars-look-ahead-to-education-policy-in-2027/",
+          "s": "Predictions include more AI in K-12 policy debates, closer regulation of voucher programs and early decisions for 21 new governors.",
+          "d": "DEC 15",
+          "th": [
+            "aigov",
+            "choice"
+          ]
+        },
+        {
+          "t": "‘Title I for rich kids’ and other predictions for the Federal Scholarship Tax Credit",
+          "u": "https://www.brookings.edu/articles/title-i-for-rich-kids-and-other-predictions-for-the-federal-scholarship-tax-credit/",
+          "s": "Predicts that the wealthiest counties will raise far more per child than the poorest.",
+          "th": [
+            "choice"
+          ]
+        },
+        {
+          "t": "Who is likely to benefit from the Federal Scholarship Tax Credit?",
+          "u": "https://www.brookings.edu/articles/who-is-likely-to-benefit-from-the-federal-scholarship-tax-credit/",
+          "s": "Examines which families stand to gain from the program.",
+          "th": [
+            "choice"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EdTech Digest",
+      "dom": "edtechdigest.com",
+      "icon": "ti-article",
+      "note": "No items dated Dec. 24–Jan. 1 found; December columns listed.",
+      "arts": [
+        {
+          "t": "Everyone Wants to Be a District Partner. What Does It Actually Take to Be One?",
+          "u": "https://www.edtechdigest.com/2026/12/23/everyone-wants-to-be-a-district-partner-what-does-it-actually-take-to-be-one/",
+          "s": "Asks what earns district leaders' trust before, during and after a purchase.",
+          "d": "DEC 23",
+          "th": [
+            "proof"
+          ]
+        },
+        {
+          "t": "In 2027, Technology Will Make K–12 Attendance Teams Bigger",
+          "u": "https://www.edtechdigest.com/2026/12/10/in-2027-technology-will-make-k-12-attendance-teams-bigger/",
+          "s": "A guest column predicts more districts will share a platform with city agencies and workforce boards to tackle absenteeism.",
+          "d": "DEC 10",
+          "th": [
+            "support"
+          ]
+        },
+        {
+          "t": "The Success of New Campus Technology Projects Depends on People, Not Software",
+          "u": "https://www.edtechdigest.com/2026/12/02/the-success-of-new-campus-technology-projects-depends-on-people-not-software/",
+          "s": "Argues that people decide whether campus technology projects succeed, and says average space use on U.S. campuses fell to 45% last fall.",
+          "d": "DEC 2"
+        }
+      ]
+    }
+  ]
+}
